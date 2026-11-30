@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mcduarte2000/genealogia-portugal/schemas/person.schema.json",
+  "title": "Pessoa",
+  "description": "Canonical person record. Mirrored as data/pessoas/<slug>.md (nosportugueses.pt style) and indexed in data/pessoas/pessoas.csv. Dates ISO 8601; approximate dates prefixed with ~.",
+  "type": "object",
+  "required": ["id", "nome"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "nome": { "type": "string", "minLength": 1 },
+    "nomes_alternativos": { "type": "array", "items": { "type": "string" } },
+    "nascimento": { "$ref": "#/$defs/dataAprox" },
+    "obito": { "$ref": "#/$defs/dataAprox" },
+    "apelidos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nome"],
+        "properties": {
+          "nome": { "type": "string" },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "eventos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tipo", "data"],
+        "properties": {
+          "tipo": { "enum": ["batismo", "casamento", "obito"] },
+          "data": { "type": "string", "pattern": "^(\\d{4}-\\d{2}-\\d{2}|~\\d{4}(-\\d{2}(-\\d{2})?)?|c\\. \\d{4})$" },
+          "local": { "$ref": "#/$defs/entidade" },
+          "paroquial": { "$ref": "#/$defs/entidade" },
+          "conservatoria": { "$ref": "#/$defs/entidade" },
+          "livro": {
+            "type": "object",
+            "properties": {
+              "numero": { "type": "string" },
+              "url": { "type": "string", "format": "uri" }
+            }
+          },
+          "folio": { "type": "integer", "minimum": 1 },
+          "detalhes": {
+            "type": "object",
+            "properties": {
+              "conjuge": { "$ref": "#/$defs/pessoaRef" },
+              "idade_no_evento": { "type": "string" },
+              "pais": { "type": "array", "items": { "$ref": "#/$defs/pessoaRef" } },
+              "padrinhos": { "type": "array", "items": { "$ref": "#/$defs/pessoaRef" } },
+              "naturalidade": { "type": "string" },
+              "residencia": { "type": "string" },
+              "profissao": { "type": "string" },
+              "estado_civil": { "type": "string" },
+              "observacoes": { "type": "string" }
+            }
+          },
+          "fontes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tipo": { "enum": ["nosportugueses", "digitarq", "outra"] },
+                "url": { "type": "string", "format": "uri" },
+                "codigo_referencia": { "type": "string" }
+              },
+              "required": ["tipo", "url"]
+            }
+          }
+        }
+      }
+    },
+    "atualizado_em": { "type": "string", "format": "date" }
+  },
+  "$defs": {
+    "dataAprox": {
+      "type": "object",
+      "properties": {
+        "data": { "type": "string" },
+        "ano_aproximado": { "type": "integer" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "entidade": {
+      "type": "object",
+      "properties": {
+        "nome": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "pessoaRef": {
+      "type": "object",
+      "properties": {
+        "nome": { "type": "string" },
+        "id": { "type": "string" },
+        "nascimento_aprox": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      },
+      "required": ["nome"]
+    }
+  }
+}

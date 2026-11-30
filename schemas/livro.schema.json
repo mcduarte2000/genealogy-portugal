@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mcduarte2000/genealogia-portugal/schemas/livro.schema.json",
+  "title": "Livro",
+  "description": "Canonical book record (one digitized register book) plus its folio-level registos. Mirrored as data/livros/<slug>/livro.md and data/livros/<slug>/registos.csv.",
+  "type": "object",
+  "required": ["id", "titulo", "tipo", "estado"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^livro-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "titulo": { "type": "string" },
+    "tipo": { "enum": ["batismos", "casamentos", "obitos", "outro"] },
+    "serie": { "type": "string", "description": "Série description, e.g. 'Livros de registo de casamentos'" },
+    "local": { "$ref": "#/$defs/entidade" },
+    "paroquial": { "$ref": "#/$defs/entidade" },
+    "conservatoria": { "$ref": "#/$defs/entidade" },
+    "arquivo": { "type": "string", "description": "e.g. 'Arquivo Nacional da Torre do Tombo (ANTT)'" },
+    "anos": { "type": "string", "description": "e.g. '1943-1943'" },
+    "codigo_referencia": { "type": ["string", "null"], "description": "PT/TT/... reference code" },
+    "estado": { "enum": ["nao_iniciado", "em_transcricao", "transcrito", "revisto"] },
+    "total_folios": { "type": ["integer", "null"], "minimum": 1 },
+    "folios_transcritos": { "type": "array", "items": { "type": "integer", "minimum": 1 } },
+    "fontes": {
+      "type": "object",
+      "properties": {
+        "nosportugueses_livro_url": { "type": ["string", "null"], "format": "uri" },
+        "digitarq_details_url": { "type": ["string", "null"], "format": "uri" },
+        "digitarq_viewer_url": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "registos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["registo_id", "folio", "data"],
+        "properties": {
+          "registo_id": { "type": "string" },
+          "folio": { "type": "integer", "minimum": 1 },
+          "data": { "type": "string", "description": "ISO 8601 or ~YYYY approximate" },
+          "intervenientes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "nome": { "type": "string" },
+                "papel": { "type": "string", "description": "noivo, noiva, batizando, pai, mae, falecido, padrinho, ..." },
+                "idade": { "type": ["string", "null"] },
+                "naturalidade": { "type": ["string", "null"] },
+                "residencia": { "type": ["string", "null"] },
+                "profissao": { "type": ["string", "null"] },
+                "estado_civil": { "type": ["string", "null"] },
+                "pessoa_id": { "type": ["string", "null"] }
+              },
+              "required": ["nome", "papel"]
+            }
+          },
+          "observacoes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "transcrito_por": { "type": ["string", "null"] },
+    "atualizado_em": { "type": "string", "format": "date" }
+  },
+  "$defs": {
+    "entidade": {
+      "type": "object",
+      "properties": {
+        "nome": { "type": "string" },
+        "url": { "type": ["string", "null"], "format": "uri" }
+      }
+    }
+  }
+}

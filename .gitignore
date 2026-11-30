@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data scratch (raw image downloads, OCR temp)
+scratch/
+*.tif
+*.tiff
+*.jpg
+!sources/**/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db

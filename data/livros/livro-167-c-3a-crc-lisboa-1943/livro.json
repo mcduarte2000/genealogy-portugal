@@ -1,0 +1,39 @@
+{
+  "id": "livro-167-c-3a-crc-lisboa-1943",
+  "titulo": "Livro de Casamentos nº 167-C (1943)",
+  "tipo": "casamentos",
+  "serie": "Livros de registo de casamentos",
+  "local": {
+    "nome": "Lisboa",
+    "url": "https://nosportugueses.pt/pt/locais/174/lisboa"
+  },
+  "conservatoria": {
+    "nome": "3ª Conservatória do Registo Civil de Lisboa",
+    "url": "https://nosportugueses.pt/pt/locais/15003/3a-conservatoria-do-registo-civil-de-lisboa"
+  },
+  "arquivo": "Arquivo Nacional da Torre do Tombo (ANTT)",
+  "anos": "1943-1943",
+  "codigo_referencia": "PT/TT/RC/CRCLSB3/002/0167-C",
+  "estado": "em_transcricao",
+  "total_folios": null,
+  "folios_transcritos": [1051],
+  "fontes": {
+    "nosportugueses_livro_url": "https://nosportugueses.pt/pt/livro/518223",
+    "digitarq_details_url": "https://digitarq.arquivos.pt/documentDetails/b5e5d7429a5842abb0d777330b96d51b",
+    "digitarq_viewer_url": null
+  },
+  "registos": [
+    {
+      "registo_id": "livro-167-c-folio-1051",
+      "folio": 1051,
+      "data": "1943-12-26",
+      "intervenientes": [
+        { "nome": "Alberto Cunha", "papel": "noivo", "idade": "c. 26 anos", "pessoa_id": "alberto-cunha" },
+        { "nome": "Liberdade das Dores Paulo", "papel": "noiva", "idade": "c. 26 anos" }
+      ],
+      "observacoes": "Casamento celebrado na 3ª Conservatória do Registo Civil de Lisboa. Dados conforme índice do NÓS Portugueses (livro 518223); transcrição integral do assento pendente de consulta das imagens no Digitarq."
+    }
+  ],
+  "transcrito_por": null,
+  "atualizado_em": "2026-11-30"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "alberto-cunha",
+  "nome": "Alberto Cunha",
+  "nascimento": {
+    "data": "~1918",
+    "ano_aproximado": 1918
+  },
+  "apelidos": [
+    {
+      "nome": "Cunha",
+      "url": "https://nosportugueses.pt/pt/apelido/16/cunha"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "casamento",
+      "data": "1943-12-26",
+      "local": {
+        "nome": "Lisboa",
+        "url": "https://nosportugueses.pt/pt/locais/174/lisboa"
+      },
+      "conservatoria": {
+        "nome": "3ª Conservatória do Registo Civil de Lisboa",
+        "url": "https://nosportugueses.pt/pt/locais/15003/3a-conservatoria-do-registo-civil-de-lisboa"
+      },
+      "livro": {
+        "numero": "167-C",
+        "url": "https://nosportugueses.pt/pt/livro/518223"
+      },
+      "folio": 1051,
+      "detalhes": {
+        "conjuge": {
+          "nome": "Liberdade das Dores Paulo",
+          "nascimento_aprox": "~1918",
+          "url": "https://nosportugueses.pt/pt/nome/3330101/liberdade-das-dores-paulo"
+        },
+        "idade_no_evento": "c. 26 anos"
+      },
+      "fontes": [
+        {
+          "tipo": "nosportugueses",
+          "url": "https://nosportugueses.pt/pt/livro/518223",
+          "codigo_referencia": "PT/TT/RC/CRCLSB3/002/0167-C"
+        },
+        {
+          "tipo": "nosportugueses",
+          "url": "https://nosportugueses.pt/pt/paroquiais/15003/3a-conservatoria-do-registo-civil-de-lisboa"
+        }
+      ]
+    }
+  ],
+  "atualizado_em": "2026-11-30"
+}
