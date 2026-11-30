@@ -32,7 +32,7 @@ def slug_for(label, year, slug_prefix):
 
 # Notas ao nível do livro (coluna Observações do índice), em português.
 OBSERVACOES = {
-    "001-C": "A numeração própria do livro salta os nº 51–60 (verificado visualmente: fol. 72 = nº 50, fol. 73 = nº 61) — existem 235 dos 245 assentamentos numerados.",
+    "001-C": "A numeração dos assentos de casamento civil tem saltos (ex.: ao nº 50 segue-se o nº 61); pelo meio há páginas com transcrições de assentos paroquiais e certidões (numeração de página própria), integradas na secção Transcrições do livro.",
 }
 
 

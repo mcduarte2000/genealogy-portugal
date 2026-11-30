@@ -4,7 +4,7 @@
 
 - **Datas:** 01.04.1911 – 18.08.1911
 - **Imagens:** 388 folios digitalizados
-- **Assentos:** 235 casamentos (nº 1–245; os nº 51–60 não constam neste livro)
+- **Assentos:** 235 casamentos (numeração civil de 1 a 245, com saltos — ex.: ao nº 50 segue-se o nº 61). O livro inclui ainda páginas com transcrições de assentos paroquiais/certidões (ver secção Transcrições).
 - **Digitarq:** [visor do livro](https://digitarq.arquivos.pt/fileViewer/3c371e90e1ab410e8a213f851ad6c1ca?isRepresentation=false)
 
 ## Índice do livro

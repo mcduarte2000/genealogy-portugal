@@ -4,7 +4,7 @@ Livros com link Digitarq, Datas, Imagens (nº de imagens/PDFs), Assent. (nº de 
 
 | Livros | Datas | Imagens | Assent. | Digitarq | Observações |
 |---|---|---|---|---|---|
-| [001-C](livros/001-c-1911/livro.md) | 1911-04-01 – 1911-08-17 | 388 | 235 | [Digitarq](https://digitarq.arquivos.pt/fileViewer/3c371e90e1ab410e8a213f851ad6c1ca?isRepresentation=false) | A numeração própria do livro salta os nº 51–60 (verificado visualmente: fol. 72 = nº 50, fol. 73 = nº 61) — existem 235 dos 245 assentamentos numerados. |
+| [001-C](livros/001-c-1911/livro.md) | 1911-04-01 – 1911-08-17 | 388 | 235 | [Digitarq](https://digitarq.arquivos.pt/fileViewer/3c371e90e1ab410e8a213f851ad6c1ca?isRepresentation=false) | A numeração dos assentos de casamento civil tem saltos (ex.: ao nº 50 segue-se o nº 61); pelo meio há páginas com transcrições de assentos paroquiais e certidões (numeração de página própria), integradas na secção Transcrições do livro. |
 | 002-C | 1911-08-17 – 1911-12-11 | 382 |  | [Digitarq](https://digitarq.arquivos.pt/fileViewer/73554c89bf63437cb8efdd4445d137d1?isRepresentation=false) |  |
 | 003-C | 1911 | 76 |  | [Digitarq](https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false) |  |
 | 005-C | 1912-04-13 – 1912-08-14 |  |  | [Digitarq](https://digitarq.arquivos.pt/fileViewer/0f95bf2f937a43baadebe862d626e7bd?isRepresentation=false) |  |
