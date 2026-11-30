@@ -5,12 +5,24 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Data scratch (raw image downloads, OCR temp)
+# Data scratch (raw image downloads, OCR temp) — NEVER commit source documents
 scratch/
+archive/
+*.db
+*.sqlite
+*.sqlite3
 *.tif
 *.tiff
 *.jpg
+*.jpeg
+*.png
+*.pdf
 !sources/**/*.jpg
+
+# tombo.pt crawl output stays local (links are curated into the index pages instead)
+sources/tombo-pt/index.json
+sources/tombo-pt/index.md
+sources/tombo-pt/livros.csv
 
 # OS
 .DS_Store

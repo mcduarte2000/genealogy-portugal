@@ -2,7 +2,7 @@
 
 ## Mission
 
-Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arquivo Nacional da Torre do Tombo (ANTT)** and other Portuguese archives: go through the digitized book images **folio by folio**, extract every name and vital event (batismos, casamentos, óbitos), and publish the indexes in the GitHub repo in **three synchronized formats**: `.md` (human-readable, mirrors the nosportugueses.pt style), `.json` (canonical, schema-validated), `.csv` (flat searchable index).
+Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arquivo Nacional da Torre do Tombo (ANTT)** and other Portuguese archives: go through the digitized book images **folio by folio**, extract every name and vital event (batismos, casamentos, óbitos), and publish the indexes in the GitHub repo in **three synchronized formats**: `.md` (human-readable, see person template below), `.json` (canonical, schema-validated), `.csv` (flat searchable index).
 
 ## Sources
 
@@ -14,13 +14,13 @@ Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arqui
 - **Reference codes** follow `PT/TT/<fundo>/...`. Civil registry example: `PT/TT/RC/CRCLSB3/002/0167-C` = ANTT / Registo Civil / 3ª Conservatória do Registo Civil de Lisboa / série 002 "Livros de registo de casamentos" / livro nº. Image file names look like `PT-TT-RC-CRCLSB3-002-00176_m0001.tif`
 - Image servers are **digilib / IIPImage**: fetch images programmatically via the IIIF Image API (`/iiif/{id}/full/full/0/default.jpg`, with `region/size/rotation/quality` segments) or the IIP protocol (`?FIF=<path>&WID=<px>&CVT=JPEG`). See `sources/digitarq-torre-do-tombo.md`.
 
-### 2. NÓS Portugueses (index / cross-reference)
+### 2. tombo.pt (aggregator)
 
-- `https://nosportugueses.pt/pt/...` page types: `/nome/<id>/` (person), `/apelido/<id>/` (surname), `/locais/<id>/` (civil places), `/paroquiais/<id>/` (parish places), `/livro/<id>/` (book index — e.g. livro `518223` = Livro de Casamentos nº 167-C, 3ª CRC Lisboa, 1943)
+- Municipality pages `/m/<code>` (e.g. `/m/lsb` = Lisboa, `#MARR` = casamentos) with series tables; each livro row links to its Digitarq `fileViewer` URL and carries the código de referência in the link title. Useful to find the Digitarq link of any given livro.
 
-### 3. Aggregators
+### 3. Other references kept as project sources (see `sources/`)
 
-- `tombo.pt` (navigation by territory to all online parish/civil books), `repositoriohistorico.pt`
+- nosportugueses.pt (page types `/nome/ /apelido/ /locais/ /paroquiais/ /livro/`), repositoriohistorico.pt — kept as source references only; do not link them from the published markdown pages.
 
 ## MCP usage rules (mandatory)
 
@@ -31,56 +31,68 @@ Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arqui
 ## Repository layout
 
 ```
-README.md                  overview (EN)
+README.md                  overview
 AGENTS.md                  this file — working rules for agents
 schemas/
   person.schema.json       canonical person (JSON Schema 2020-12)
   livro.schema.json        canonical book + registos (JSON Schema 2020-12)
-data/
-  livros/<slug>/           one folder per book
-    livro.md               human-readable book page + table of registos
+kb/                        document templates by type/locality/date (OCR+vision KB)
+data/registos-paroquiais-e-civis/<distrito>/<concelho>/<freguesia-ou-conservatoria>/
+  index.md                 entity page
+  batismos/index.md       livro index tables: Livros | Datas | Imagens | Assent. | Digitarq
+  casamentos/index.md     (one Digitarq link per livro; Imagens = nº de imagens/PDFs,
+  obitos/index.md          Assent. = nº de registos — filled when the book is digitalized)
+  <tipo>/livros/<slug>/    one folder per transcribed book
+    livro.md               índice do livro: table of all registos (names of people in each
+                           record incl. father/mother, date, location) + notes
     livro.json             canonical book (validated against schemas/livro.schema.json)
-    registos.csv           one row per assento (folio-level transcription)
-  pessoas/<slug>.md|.json  one person per file pair
-    pessoas.csv            flat index of all persons
-  eventos/eventos.csv      flat index of all events across all books
-sources/                   notes on each source (Digitarq, nosportugueses, aggregators)
-scripts/                   Python helpers (fetch images, OCR assist, csv/json sync)
+    registos.csv           one row per assento (folio-level transcription + record text/notes)
+data/pessoas/<slug>.md|.json  one person per file pair
+  pessoas.csv               flat index of all persons
+data/eventos/eventos.csv    flat index of all events across all books
+sources/                   notes on each source (Digitarq, link aggregators, ...)
+scripts/                   Python helpers (index generation, OCR/validate, ...)
+scratch/                   local-only working area (images, OCR drafts) — NEVER committed
 ```
 
 ## Data model — every record exists in 3 formats, kept in sync
 
-1. **`.md`** — human-readable, mirrors the nosportugueses.pt style (see person template below). Dates as `DD.MM.YYYY`, approximate dates as `c. YYYY`.
+1. **`.md`** — human-readable (see person template below). Dates as `DD.MM.YYYY`, approximate dates as `c. YYYY`.
 2. **`.json`** — canonical structured record, validated against `schemas/*.schema.json`. Dates ISO 8601 (`YYYY-MM-DD`), approximate as `~YYYY`.
 3. **`.csv`** — flat index rows: `data/pessoas/pessoas.csv`, `data/eventos/eventos.csv`, and per-book `data/livros/<slug>/registos.csv`.
 
-## Person template (`.md`) — mirrors nosportugueses.pt
+A **SQLite database** is the queryable form of all of the above: `schemas/database.sql` (DDL: `locais`, `livros`, `registos`, `pessoas`, `eventos`, `evento_pessoa`, views `v_casamentos` / `v_pessoa_timeline`), built by `python3 scripts/load_sqlite.py` into `./genealogy.db` (gitignored). See `docs/data-model.md`. When adding records, keep .md/.json/.csv in sync and reload the DB with the script.
+
+## Person template (`.md`)
 
 ```markdown
 # Alberto Cunha
 
 * c. 1918
 
-* [Apelido](https://nosportugueses.pt/pt/apelido/16/cunha)
+* Apelido: Cunha
 
 ## Casamentos
 
-1. [Lisboa](https://nosportugueses.pt/pt/locais/174/lisboa), [3ª Conservatória do Registo Civil de Lisboa](https://nosportugueses.pt/pt/locais/15003/3a-conservatoria-do-registo-civil-de-lisboa), 26.12.1943, com c. 26 anos
+1. Lisboa, 3ª Conservatória do Registo Civil de Lisboa, 26.12.1943, com c. 26 anos
 
-   [Liberdade das Dores Paulo c. 1918](https://nosportugueses.pt/pt/nome/3330101/liberdade-das-dores-paulo)
+   Liberdade das Dores Paulo c. 1918
 
 ## Informação sobre Casamentos
 
-1. [Lisboa](https://nosportugueses.pt/pt/paroquiais/174/lisboa), [3ª Conservatória do Registo Civil de Lisboa](https://nosportugueses.pt/pt/paroquiais/15003/3a-conservatoria-do-registo-civil-de-lisboa), 26.12.1943, [Livro 167-C](https://nosportugueses.pt/pt/livro/518223), Folio 1051
+1. Lisboa, 3ª Conservatória do Registo Civil de Lisboa, 26.12.1943, Livro 167-C, Folio 1051
+   - [Digitarq](https://digitarq.arquivos.pt/documentDetails/b5e5d7429a5842abb0d777330b96d51b)
 ```
+
+Note: published markdown pages must not link to nosportugueses.pt — that site stays a project *source* only (see `sources/`). Every event cites livro + folio + Digitarq URL.
 
 ## Transcription workflow (per book)
 
-1. Receive a book pointer: a nosportugueses `/pt/livro/<id>` link or a Digitarq `details`/`viewer` id.
-2. Identify the book: conservatória/paróquia, série (batismos / casamentos / óbitos), livro nº, year range, código de referência (`PT/TT/...`), Digitarq viewer URL, nosportugueses livro URL.
-3. Create `data/livros/<slug>/` with `livro.md`, `livro.json`, `registos.csv` (slug e.g. `livro-167-c-3a-crc-lisboa-1943`).
+1. Receive a book pointer: a Digitarq `details`/`fileViewer`/`viewer` id (from the user or from a section index page).
+2. Identify the book: conservatória/paróquia, série (nascimentos / casamentos / óbitos), livro nº, date range, código de referência (`PT/TT/...`), Digitarq fileViewer URL (tombo.pt gives it per livro).
+3. Create `data/registos-paroquiais-e-civis/<distrito>/<concelho>/<entidade>/<tipo>/livros/<slug>/` with `livro.md` (índice do livro), `livro.json`, `registos.csv` (slug e.g. `001-c-1911`).
 4. Open the Digitarq viewer and go **folio by folio** through the images. For each assento record: folio, data, tipo, every name with its role (noivo/noiva, batizando/pai/mãe, falecido/...), idade, naturalidade, residência, profissão, estado civil, pais, padrinhos, observações. Mark uncertain readings with `?` — **never invent data**; preserve original spelling (`[sic]` if needed).
-5. For each person named, create/update `data/pessoas/<slug>.md` + `.json` following the template; link nosportugueses pages when they exist.
+5. For each person named, create/update `data/pessoas/<slug>.md` + `.json` following the template.
 6. Append one row per event to `data/eventos/eventos.csv` and one row per person to `data/pessoas/pessoas.csv`.
 7. Validate all `.json` against the schemas before pushing.
 8. Push with the **GitHub MCP** (`push_files`), commit message like: `livro 167-C 3ª CRC Lisboa 1943: folios 1000–1100 (42 registos)`.
@@ -88,15 +100,16 @@ scripts/                   Python helpers (fetch images, OCR assist, csv/json sy
 
 ## Conventions
 
-- ids: lowercase ASCII slugs, e.g. `alberto-cunha`, `livro-167-c-3a-crc-lisboa-1943`
+- ids: lowercase ASCII slugs, e.g. `alberto-cunha`; book slug `001-c-1911` under `data/registos-paroquiais-e-civis/<distrito>/<concelho>/<entidade>/<tipo>/livros/`
 - dates: `DD.MM.YYYY` in `.md` (as in the source), ISO 8601 in `.json`/`.csv`; approximate: `c. ` in md, `~` in json/csv
 - language: data in Portuguese; docs (README/AGENTS) in English with PT terms
-- every event must cite: **livro nº + folio + source URL** (nosportugueses livro page and/or Digitarq viewer/details URL)
+- every event must cite: **livro nº + folio + Digitarq URL** (fileViewer/viewer/details)
 - privacy/legality: publish only records already public in Portugal (batismos ≥ 100 anos, casamentos ≥ 75 anos, óbitos ≥ 50 anos) or already public on the source site — never publish restricted records
 - branches: small batches straight to `main`; large books (> 500 folios) on a feature branch + PR
 
 ## Tooling notes
 
 - Scripts live in `scripts/` (Python). Use **Context7** to check library APIs before writing code (resolve_library_id → query_docs).
-- OCR (pytesseract) may assist reading folio images, but **every field must be human-verified against the image** before committing.
-- Image fetching from Digitarq: IIIF Image API or IIP `FIF/WID/CVT` parameters on the digilib server (details in `sources/digitarq-torre-do-tombo.md`, verified via Context7/IIPImage docs).
+- **Two-pass transcription (MVP architecture):** (1) OCR pre-pass (tesseract `-l por`) on every folio image → draft text; (2) vision pass: feed the image + OCR draft + the KB template (`kb/<tipo>/<ano>-<local>.md`) to the model and have it correct the OCR against the image ("transcribe exactly what is written"). The KB holds the fixed boilerplate of each document type (casamentos/nascimentos/óbitos) by locality+date, so the model only has to resolve the variable fields (names, dates, places, ages). OCR output is a hint only — **every published field comes from the vision pass reading the image**.
+- Image fetching from Digitarq: page list via `GET /rdigital/{documentId}?fromIndex=N&max=M`; images via `GET /api/rdigital/dissemination?fileId=<id>&download=true` (details in `sources/digitarq-torre-do-tombo.md`).
+- **Download etiquette (MVP):** wait **at least 60 seconds between each file download** from the archive servers (sequential, throttled — never parallel bursts). After a book is processed, move its downloaded files to a separate local **archive folder** (outside the repo). **PDFs/images are stored only locally on the user's computer and are NEVER committed to git** (see `.gitignore`). Only transcribed data (.md/.json/.csv) goes to the repo.
