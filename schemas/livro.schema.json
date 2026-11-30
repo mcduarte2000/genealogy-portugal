@@ -8,7 +8,7 @@
   "properties": {
     "id": { "type": "string", "pattern": "^livro-[a-z0-9]+(-[a-z0-9]+)*$" },
     "titulo": { "type": "string" },
-    "tipo": { "enum": ["batismos", "casamentos", "obitos", "outro"] },
+    "tipo": { "enum": ["batismos", "casamentos", "obitos", "divorcios", "outro"] },
     "serie": { "type": "string", "description": "Série description, e.g. 'Livros de registo de casamentos'" },
     "local": { "$ref": "#/$defs/entidade" },
     "paroquial": { "$ref": "#/$defs/entidade" },

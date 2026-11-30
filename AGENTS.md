@@ -2,7 +2,7 @@
 
 ## Mission
 
-Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arquivo Nacional da Torre do Tombo (ANTT)** and other Portuguese archives: go through the digitized book images **folio by folio**, extract every name and vital event (batismos, casamentos, óbitos), and publish the indexes in the GitHub repo in **three synchronized formats**: `.md` (human-readable, see person template below), `.json` (canonical, schema-validated), `.csv` (flat searchable index).
+Digitalize and index books held at the **Biblioteca Nacional de Portugal / Arquivo Nacional da Torre do Tombo (ANTT)** and other Portuguese archives: go through the digitized book images **folio by folio**, extract every name and vital event (batismos, casamentos, óbitos, divórcios), and publish the indexes in the GitHub repo in **three synchronized formats**: `.md` (human-readable, see person template below), `.json` (canonical, schema-validated), `.csv` (flat searchable index).
 
 ## Sources
 
@@ -52,8 +52,22 @@ data/pessoas/<slug>.md|.json  one person per file pair
 data/eventos/eventos.csv    flat index of all events across all books
 sources/                   notes on each source (Digitarq, link aggregators, ...)
 scripts/                   Python helpers (index generation, OCR/validate, ...)
+html/                      static website served by GitHub Pages (see html/README.md):
+  index.html + js/ + assets/  app (SQLite-in-WASM, hash router, FTS5 search)
+  vendor/                     vendored libs (Carbon CSS, SQLite WASM)
+  data/manifest.json + data/data-<hash>.db   the committed web DB (cache-busted name)
 scratch/                   local-only working area (images, OCR drafts) — NEVER committed
 ```
+
+## Static website (html/)
+
+- The site is 100% static (GitHub Pages, folder `/html`): one SQLite file
+  `html/data/data-<hash>.db` (committed, gitignored elsewhere via `!html/data/*.db`)
+  is loaded in the browser via the official SQLite WASM build (FTS5) and every
+  page is rendered from SQL through a hash router. No backend.
+- Regenerate after changing `data/`: `python3 scripts/load_sqlite.py && python3 scripts/build_web_db.py`,
+  then commit `html/data/` and push (GitHub MCP) — Pages publishes it. Details: `html/README.md`.
+- Icons for the site come from iconsatlas.com (MIT); refresh with `python3 scripts/build_icon_sprite.py`.
 
 ## Data model — every record exists in 3 formats, kept in sync
 
@@ -61,7 +75,7 @@ scratch/                   local-only working area (images, OCR drafts) — NEVE
 2. **`.json`** — canonical structured record, validated against `schemas/*.schema.json`. Dates ISO 8601 (`YYYY-MM-DD`), approximate as `~YYYY`.
 3. **`.csv`** — flat index rows: `data/pessoas/pessoas.csv`, `data/eventos/eventos.csv`, and per-book `data/livros/<slug>/registos.csv`.
 
-A **SQLite database** is the queryable form of all of the above: `schemas/database.sql` (DDL: `locais`, `livros`, `registos`, `pessoas`, `eventos`, `evento_pessoa`, views `v_casamentos` / `v_pessoa_timeline`), built by `python3 scripts/load_sqlite.py` into `./genealogy.db` (gitignored). See `docs/data-model.md`. When adding records, keep .md/.json/.csv in sync and reload the DB with the script.
+A **SQLite database** is the queryable form of all of the above: `schemas/database.sql` (DDL: `locais`, `livros`, `registos`, `pessoas`, `eventos`, `evento_pessoa`, views `v_casamentos` / `v_divorcios` / `v_pessoa_timeline`), built by `python3 scripts/load_sqlite.py` into `./genealogy.db` (gitignored). See `docs/data-model.md`. When adding records, keep .md/.json/.csv in sync and reload the DB with the script.
 
 ## Person template (`.md`)
 

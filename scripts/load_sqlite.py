@@ -47,7 +47,7 @@ def upsert_pessoa(cur, nome, ano_nasc_aprox=None, sexo=None, pessoa_id=None, url
     return cur.lastrowid
 
 
-TIPO_MAP = {'batismos': 'batismo', 'casamentos': 'casamento', 'obitos': 'obito', 'outro': 'outro'}
+TIPO_MAP = {'batismos': 'batismo', 'casamentos': 'casamento', 'obitos': 'obito', 'divorcios': 'divorcio', 'outro': 'outro'}
 
 
 def main():
@@ -86,6 +86,25 @@ def main():
                 (r['registo_id'], TIPO_MAP.get(d.get('tipo'), 'outro'), r.get('data'), r.get('data'),
                  livro_id, registo_pk, r.get('observacoes')))
             evento_pk = cur.lastrowid
+            # averbamento de divórcio na margem => evento extra do tipo 'divorcio'
+            obs_txt = (r.get('observacoes') or '').lower()
+            if 'divorcio' in obs_txt or 'divórcio' in obs_txt:
+                div_id = r['registo_id'] + '-DIV'
+                m = re.search(r'senten[çc]a de (\d{1,2}) de ([a-zçãõéá]+) de (\d{4})', obs_txt)
+                div_data = None
+                if m:
+                    meses = {'janeiro':'01','fevereiro':'02','fevereiro':'02','março':'03','marco':'03','abril':'04','maio':'05','junho':'06','julho':'07','agosto':'08','setembro':'09','outubro':'10','novembro':'11','dezembro':'12'}
+                    mm = meses.get(m.group(2))
+                    if mm:
+                        div_data = '%s-%s-%02d' % (m.group(3), mm, int(m.group(1)))
+                cur.execute('INSERT OR IGNORE INTO eventos(evento_id, tipo, data, data_iso, livro_id, registo_id, observacoes) VALUES (?,?,?,?,?,?,?)',
+                            (div_id, 'divorcio', div_data, div_data, livro_id, registo_pk, r.get('observacoes')))
+                div_pk = cur.execute('SELECT id FROM eventos WHERE evento_id=?', (div_id,)).fetchone()[0]
+                for iv in r.get('intervenientes', []):
+                    if iv.get('papel') in ('noivo', 'noiva'):
+                        pid = upsert_pessoa(cur, iv.get('nome'), pessoa_id=iv.get('pessoa_id'))
+                        cur.execute('INSERT INTO evento_pessoa(evento_id, pessoa_id, papel, nome) VALUES (?,?,?,?)',
+                                    (div_pk, pid, 'divorciado/a: ' + iv['papel'], iv.get('nome')))
             for iv in r.get('intervenientes', []):
                 ano = None
                 try:

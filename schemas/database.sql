@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS livros (
     id                INTEGER PRIMARY KEY,
     codigo_referencia TEXT UNIQUE,          -- e.g. PT/TT/RC/CRCLSB3/002/0001
     titulo            TEXT NOT NULL,
-    tipo              TEXT NOT NULL CHECK (tipo IN ('batismos','casamentos','obitos','outro')),
+    tipo              TEXT NOT NULL CHECK (tipo IN ('batismos','casamentos','obitos','divorcios','outro')),
     serie             TEXT,
     anos              TEXT,                   -- e.g. '1911-1911'
     arquivo           TEXT,                   -- e.g. Arquivo Nacional da Torre do Tombo (ANTT)
@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS pessoas (
 CREATE TABLE IF NOT EXISTS eventos (
     id          INTEGER PRIMARY KEY,
     evento_id   TEXT UNIQUE NOT NULL,        -- e.g. CRCLSB3-002-00001-C-0001
-    tipo        TEXT NOT NULL CHECK (tipo IN ('batismo','casamento','obito','outro')),
+    tipo        TEXT NOT NULL CHECK (tipo IN ('batismo','casamento','obito','divorcio','outro')),
     data        TEXT,
     data_iso    TEXT,
     local_id    INTEGER REFERENCES locais(id),
@@ -127,6 +127,17 @@ LEFT JOIN locais l ON l.id = e.local_id
 LEFT JOIN evento_pessoa ep ON ep.evento_id = e.id AND ep.papel IN ('noivo','noiva')
 WHERE e.tipo = 'casamento'
 GROUP BY e.id;
+
+-- Divorce sentences / averbamentos de divórcio (recorded as events linked to the
+-- casamento registo where the averbamento was written, or as standalone registos).
+CREATE VIEW IF NOT EXISTS v_divorcios AS
+SELECT e.evento_id, e.data_iso, e.data,
+       l.nome AS local, lb.codigo_referencia AS livro, r.folio, r.url_digitarq, r.observacoes
+FROM eventos e
+JOIN registos r ON r.id = e.registo_id
+JOIN livros lb  ON lb.id = e.livro_id
+LEFT JOIN locais l ON l.id = e.local_id
+WHERE e.tipo = 'divorcio';
 
 -- A person's full timeline.
 CREATE VIEW IF NOT EXISTS v_pessoa_timeline AS

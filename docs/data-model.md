@@ -16,7 +16,7 @@ fontes  locais  livros  registos  pessoas  eventos  evento_pessoa
 
 - **livros** — one row per register book (codigo_referencia, tipo, anos, estado, Digitarq URL).
 - **registos** — one row per assentamento (numero, folio, data, observacoes, Digitarq link).
-- **eventos** — one row per event (batismo / casamento / obito) linked to its livro+registo.
+- **eventos** — one row per event (batismo / casamento / obito / **divorcio**) linked to its livro+registo. Averbamentos de divórcio written in the margin of a casamento registo are loaded as extra `divorcio` events (`<registo_id>-DIV`).
 - **pessoas** — canonical people, deduplicated by `nome_norm` (+ approximate birth year).
 - **evento_pessoa** — participants per event with `papel` (noivo, noiva, pai do noivo,
   mae da noiva, padrinho, ...), plus idade, profissao, naturalidade, residencia.
@@ -24,6 +24,7 @@ fontes  locais  livros  registos  pessoas  eventos  evento_pessoa
 Useful views:
 
 - `v_casamentos` — each marriage with noivo/noiva side by side, livro, folio, Digitarq link.
+- `v_divorcios` — divorce sentences/averbamentos with date, livro, folio.
 - `v_pessoa_timeline` — full event timeline of a person.
 
 Example queries:
