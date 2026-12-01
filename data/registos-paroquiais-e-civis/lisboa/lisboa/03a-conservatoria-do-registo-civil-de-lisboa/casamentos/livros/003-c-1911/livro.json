@@ -1,0 +1,3716 @@
+{
+  "id": "livro-003-c-1911",
+  "titulo": "Livro 003-C — Casamentos 1911 — 3ª Conservatória do Registo Civil de Lisboa",
+  "tipo": "casamentos",
+  "serie": "Livros de registo de casamentos",
+  "local": {
+    "nome": "Lisboa",
+    "url": null
+  },
+  "conservatoria": {
+    "nome": "3ª Conservatória do Registo Civil de Lisboa",
+    "url": null
+  },
+  "arquivo": "Arquivo Nacional da Torre do Tombo (ANTT)",
+  "anos": "1911-1911",
+  "codigo_referencia": "PT/TT/RC/CRCLSB3/002/0003",
+  "estado": "transcrito",
+  "total_folios": 76,
+  "fontes": {
+    "nosportugueses_livro_url": null,
+    "digitarq_details_url": "https://digitarq.arquivos.pt/details/08130e9f049b4bf6bb037ce3bef71016",
+    "digitarq_viewer_url": "https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false"
+  },
+  "registos": [
+    {
+      "registo_id": "002-00003-C-0001",
+      "folio": 8,
+      "data": "1911-12-11",
+      "intervenientes": [
+        {
+          "nome": "José Maria da Lapa e São Junior",
+          "papel": "noivo",
+          "idade": "trinta e um annos",
+          "naturalidade": "freguesia de Lagos",
+          "residencia": "Edificio da Escola Polytechnica, freguesia de S. Mamede, d'este bairro",
+          "profissao": null,
+          "estado_civil": "viuvo",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Maria de Seita e São Junior (natural de Santarém)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Marcelina Francisca Drumond Henriques (natural da ilha da Madeira), já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Luz Pereira",
+          "papel": "noiva",
+          "idade": "vite e dois annos",
+          "naturalidade": "freguesia de Vimeiro, concelho de Torres Vedras",
+          "residencia": "rua dos Condes de S. Bento nº 31, 2º, d'esta cidade",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Fernando? (natural da referida freguesia de Vimeiro)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Candida da Conceicão (tambem d'ahi), já falecidos",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Rosalina Rodrigues (solteira, maior, domestica, Travessa do F?... nº 45, 4º, em Belém)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquim de Souza Rodrigues (solteiro, maior, capitão da Guarda? Municipal?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Pureza? da Conceicão Rodrigues (solteira, maior, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José dos Santos Pereira (solteiro, maior, residente com a nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Documento: Uma escriptura (maço nº 1)'. Casamento segundo a escriptura lavrada nas notas do notario José Xavier Silveria da Motta (separação de bens). Linha da data parcialmente ilegível ('dia oyze? de mez de mez de 1911'); data confirmada pelo índice (11 dezembro). Emolumentos 1$150; sello 225 + 77. Continua m0009."
+    },
+    {
+      "registo_id": "002-00003-C-0002",
+      "folio": 9,
+      "data": "1911-12-12",
+      "intervenientes": [
+        {
+          "nome": "Augusto Brandão de Louga Ferreira",
+          "papel": "noivo",
+          "idade": "25 anos (no original)",
+          "naturalidade": "freguesia de Óbidos (baptisado)",
+          "residencia": "morador na villa de Santarém (no original)",
+          "profissao": null,
+          "estado_civil": "solteiro (no original); divorciado (1908)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Guilherme Ferreira (academico na cidade de Coimbra)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Dona Maria Romana de Louga Falcão (academica na cidade de Coimbra)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Dona Beatriz de Pa?ssos Manuel",
+          "papel": "noiva",
+          "idade": "25 anos (no original)",
+          "naturalidade": "freguesia de São Julião de villa de Condeixa? (baptisada)",
+          "residencia": "moradora na rua do Alphia? (no original)",
+          "profissao": null,
+          "estado_civil": "solteira (no original); divorciada (1908)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel da Silva Pa?ssos",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Dona Ger?va?a Joaquina Farinha de Louga Falcão",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carlos Brandão de Pa?tro? Ferreira (casado, coronel do Corpo de Estado Maior?, Praça da Alegria, Lisboa)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Jacintho d'Almeida e Souza Falcão (casado, proprietario, Santarém)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Documento: Uma certidão de divórcio (maço nº 2)'. Transcrito em Lisboa aos 12 de mezembro de 1911. Original: casamento catholico aos 09 dias do mez de mez? de mil oitocentos e noventa e seis (09.?.1896), egreja parochial da Sé de Leiria, bairro do Rocio; celebrante prior parochial da Sé de Leiria. AVERBAMENTO na margem: 'Por setença de tres de Abril de mil novecentos e ouze [oito], proferida no juizo da primeira vara de Lisboa, cartório do 2º officio, foi decretado o divorcio definitivo. (maço nº 5). Lisboa 12 de mezembro de 1911'. Assinaturas originais: Adriano Augusto Brandão de Louga Ferreira — Beatriz de Pa?ssos Manuel — Carlos Brandão de Pa?tro? Ferreira — Jacintho d'Almeida e Souza Falcão — O prior... 'Está conforme. Parochial de Leiria'. Continua m0010."
+    },
+    {
+      "registo_id": "002-00003-C-0003",
+      "folio": 11,
+      "data": "1911-12-14",
+      "intervenientes": [
+        {
+          "nome": "Ricardo Augusto Brandão de Louga Ferreira",
+          "papel": "noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": "Lisboa",
+          "profissao": null,
+          "estado_civil": "divorciado",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Dona Beatriz de Pa?ssos Manuel",
+          "papel": "noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": "Lisboa",
+          "profissao": null,
+          "estado_civil": "divorciada",
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Documento: Uma setença de divórcio (maço nº 5)'. Transcrição da sentence de divórcio legitimo: author Ricardo Augusto Brandão de Louga Ferreira, ré Dona Beatriz de Pa?ssos Manuel; escrivão Francisco Ignacio d'Abreu Moniz Henriques, 2º ofício do Juizo de direito da 1ª vara cível de Lisboa. Sentença: 'Julgo procedente e provada a presente acção... divorcio entre os ditos conjuges para todos os effeitos legaes, não havendo filhos...' — Lisboa tres de Abril de mil novecentos e oito (03.04.1908); publicada e com transito em julgado. Transcrito em Lisboa, catorze de mezembro de mil novecentos e onze (14.12.1911). Emolumentos 800 reis. No rodapé desta página inicia-se o nº 4 ('cfº 4')."
+    },
+    {
+      "registo_id": "002-00003-C-0004",
+      "folio": 13,
+      "data": "1911-12-14",
+      "intervenientes": [
+        {
+          "nome": "José Belchior",
+          "papel": "noivo",
+          "idade": "trinta e sete annos",
+          "naturalidade": "freguesia de Sete, concelho de Loulé",
+          "residencia": "rua de Santo Antonio? dos Capuchos nº 33, d'esta cidade",
+          "profissao": "fogueiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Belchior (natural de Loulé)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisca Rosa (natural de Loulé), já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Palmyra Leal Barata",
+          "papel": "noiva",
+          "idade": "vite e outo annos",
+          "naturalidade": "freguesia da Madalena, concelho de Olhão?",
+          "residencia": "Travessa da Sal?a? Grande? nº 44, rez do chão, freguesia de S. Mamede, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Lopes Leal",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Augusta de Jesus Barata (natural da freguesia da Madalena; aquella já fallecida, esta ahí residente)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Laurentina de Jesus (solteira, maior, domestica, rua Var?a da Gama nº 148?, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Henrique Ferreira (solteiro, maior, rua das Parreiras nº 15, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Sebastião Belchior (solteiro, maior, guarda da policia civil, rua da Fabrica? Phar?ma?ceutica? letra J.G., 4º andar)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Frederico Jorge (casado, alfaitate, rua do Salitre nº 208?, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Belchior (José) e Leal Barata (Palmyra)'. Calçada do Combro nº 38-A; José Amancio da Silva, ajudante do conservador impedido. Regimen da communhão de bens. Emolumentos 1$350; sello 245 + 77. Continua m0014."
+    },
+    {
+      "registo_id": "002-00003-C-0005",
+      "folio": 14,
+      "data": "1911-12-16",
+      "intervenientes": [
+        {
+          "nome": "Antonio Ferreira da Silva",
+          "papel": "noivo",
+          "idade": "vite e nove annos",
+          "naturalidade": "freguesia de Villa Chã, concelho de Al?os? [Albergaria?]",
+          "residencia": "rua da Conceicão e? Praça das Flores nº 31, loja, d'esta cidade",
+          "profissao": "trabalhador? (seleccionado?)",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Ferreira da Silva",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ludovina da Conceicão (naturaes da freguesia de Villa Chã, ahí residentes)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carolina Augusta do Sacramento Varella",
+          "papel": "noiva",
+          "idade": "quarenta e um annos",
+          "naturalidade": "ilha de São Thomé",
+          "residencia": "rua do Rato nº 5, 2º, freguesia de S. Mamede, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Varella (natural tambem de São Thomé, já fallecida)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria dos S?go? (testemunha?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José da Silva Lima (costureiro, maior, rua das Gaivotas? nº 53, 3º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Josefa? Sanches de Mattos (casada, emprega- do publico?, rua das Freiras/Sal?cias nº 45, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Luciano Frederico da Silva (viuvo, emprega- do?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Martins (casado, emprega- do?, residentes n'esta casa)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 5 / Ferreira da Silva (Antonio) e / Augusta do Sacramento Varella (Carolina)'. 'As ouze e meia horas da tarde do dia ouze? de mezembro de mil novecentos e onze' (dia confirmado pelo índice: 16 dezembro). Communhão de bens. Emolumentos 1$150; sello 245 + 77. Continua m0015."
+    },
+    {
+      "registo_id": "002-00003-C-0006",
+      "folio": 15,
+      "data": "1911-12-16",
+      "intervenientes": [
+        {
+          "nome": "José? Raul Gil (índice: 'João Raul Gil')",
+          "papel": "noivo",
+          "idade": "vite e trez annos",
+          "naturalidade": "freguesia de Olhão",
+          "residencia": "Praça de Dom Luiz nº 200, 4º andar, freguesia de São Paulo, d'este bairro",
+          "profissao": null,
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "João Gil (natural de Tavira, residente com o filho)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria do Rozario (natural de Olhão), já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Florinda Marita",
+          "papel": "noiva",
+          "idade": "vite e cinco annos",
+          "naturalidade": "villa e concelho de Olhão",
+          "residencia": "ahi residente, de passagem em Lisboa",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel José Marita",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Guilhermina Gil da Costa (casada, domestica) e marido José da Costa (maritimo)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Mariana Marita Gil (casada, domestica, com o nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel José Marita (pae da nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 6 / Raul Gil (José?) e / Marita (Florinda)'. 'As duas e meia horas da tarde do dia dezes?eis de mezembro de mil novecentos e onze' (16.12). Communhão de bens; 3 ultimas testemunhas não sabiam escrever. Emolumentos 1$350; sello 245 + 77. Continua m0016."
+    },
+    {
+      "registo_id": "002-00003-C-0007",
+      "folio": 16,
+      "data": "1911-12-17",
+      "intervenientes": [
+        {
+          "nome": "Antonio Maria Alves",
+          "papel": "noivo",
+          "idade": "vinte e quatro annos",
+          "naturalidade": "freguesia de Pessegueiro?, concelho da Pampilhosa",
+          "residencia": "rua da Barroca nº 64, loja, d'esta cidade",
+          "profissao": "polidor?",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco Alves Antunes",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisca Lopes (naturaes da freguesia de Pessegueiro, ahí residentes)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Silva Baptista",
+          "papel": "noiva",
+          "idade": "sessenta e? annos",
+          "naturalidade": "freguesia de S?rge?/Angeja?, concelho de Albergaria-a-Velha",
+          "residencia": "Travessa do Aud?a? Valente? nº 60?, freguesia das Or?eis?, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, documento archivado)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Ribeiro d'Almeida?",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Amelia? da Silva Baptista (natural de Albergaria-a-Velha, freguesia de Angeja?; aquella já fallecida, esta ahí residente)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Balbina Ferreira dos Santos (casada, domestica) e marido Joaquim? Oliveira dos Santos (emprega- do commercial, Travessa do Aud?a? Valente? nº 60?, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco Alves (casado, caixeiro, rua da Boa Ventura? nº 103, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Rodrigues Felix (solteiro, maior, emprega- do commercial, rua do Seixal? nº 288?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 7 / Maria Alves (Antonio) e / da Silva Baptista (Maria)' + AVERBAMENTO: 'averbamento por obito do conjugue, falecido em 26 mezembro? de 1943 Boletim nº 71 maço nº 4' + 'EU. 1937. 2'; outra nota a lápis pálida (dissolvido por obito do conjugue, falecido em 15 de mez? de 1934?, Boletim nº 283, 3 Jan? 1935). 'As doze e meia horas da tarde do dia dezes?eis de mezembro' (índice: 17 dezembro). Communhão de bens; 1ª testemunha não sabia escrever. Emolumentos 1$450; sello 255 + 77. Continua m0017."
+    },
+    {
+      "registo_id": "002-00003-C-0008",
+      "folio": 18,
+      "data": "1911-12-18",
+      "intervenientes": [
+        {
+          "nome": "Manoel Luiz Ferreira",
+          "papel": "noivo",
+          "idade": "vite e sete annos",
+          "naturalidade": "freguesia de Ceira, concelho de Coimbra",
+          "residencia": "Estrada das Laranjeiras nº 40 H, freguesia de S. Sebastião da Pedreira, d'este bairro",
+          "profissao": "sapateiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Ferreira (natural de Ceira, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonina Garcia (natural da freguesia de Carrazedo?, concelho de Amares?; residente em Lisboa)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Pulchéria d'Assumpção",
+          "papel": "noiva",
+          "idade": "vinte e quatro annos",
+          "naturalidade": "freguesia de S. Pedro, concelho de Seia?",
+          "residencia": "Praça do Duque de Saldanha nº 1, rez do chão",
+          "profissao": "costureira",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "pais incognitos",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "pais incognitos",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia Alves (casada, domestica) e marido José Maria (carpinteiro?, residentes na Calçada d'Arroyos nº 61, B, 1º, direito)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Filomena? da Silva Ribeiro (casada, domestica) e marido Manoel Ignacio d'Almeida (industrial, residents na rua da Bene? letra E, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 8 Luiz Ferreira Manuel e d'Assumpção? (Pulcheria?)'. 'dia dezes?ete de mezembro' (índice: 18 dezembro). Communhão de bens; nubentes e 3ª testemunha não sabiam escrever — a rogo Luiz Ferreira (casado, industrial, Estrada de Sete Rios). Emolumentos 1$100?; sello 225 + 77. Continua m0019."
+    },
+    {
+      "registo_id": "002-00003-C-0009",
+      "folio": 19,
+      "data": "1911-12-20",
+      "intervenientes": [
+        {
+          "nome": "Jayme Soares Ribeiro",
+          "papel": "noivo",
+          "idade": "vinte e dois annos",
+          "naturalidade": "freguesia do Fan?mumento? [Fanhamonte?], d'esta cidade",
+          "residencia": "Estrada de Sete Rios nº 474, 1º?, freguesia de S. Sebastião da Pedreira, d'este bairro",
+          "profissao": "negotiante",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Serafim Soares Ribeiro (natural de Felgueiras)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Candida da Cunha Ribeiro (natural de Amarante), já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Elisa Pereira Machado",
+          "papel": "noiva",
+          "idade": "trinta annos",
+          "naturalidade": "freguesia do Pópulo, concelho de Bequ?ella?, província de Angola?",
+          "residencia": "n'esta casa (casa nº 188? terreo, Avenida da Liberdade, freguesia do Coração de Jesus — art. 19º e 43º)",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Sebastião Pereira Machado (natural do Algarve)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Isabel Maria Rebelo Malta (natural do Sertão?, S. Luc?e?), já falecidos",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Gregório? Trindade (casada?, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Sebastião? Horta? Pereira Machado (pai da nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna? Pereira Mendonça? de Freitas (solteira, maior, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Libania Teixeira de Sá? Bar?s?o da Silva (casada, domestica, Av. da Liberdade nº 162, 3º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Fernando Fabio Teixeira Dias (solteiro, maior, guarda da marinha)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 9 Soares Ribeiro (Jayme) e Pereira Machado (Elisa)'. 'dia vite de mezembro de mil novecentos e onze', na casa nº 188? terreo, Avenida da Liberdade (art. 19º e 43º do Código). Communhão de bens; 3ª testemunha não sabia escrever. Emolumentos 1$150; sello 225 + 77. Continua m0020."
+    },
+    {
+      "registo_id": "002-00003-C-0010",
+      "folio": 20,
+      "data": "1911-12-20",
+      "intervenientes": [
+        {
+          "nome": "Agostinho Rodrigues Ferreira",
+          "papel": "noivo",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "Loulé, freguesia de S. Clemente",
+          "residencia": "Rua da? Belle? Vista? ao Grillo nº ? (preg? os Beste?), freguesia do Beato, d'esta cidade",
+          "profissao": "serralheiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Faustin? Rodrigues Ferreira (natural da freguesia de Carrapateira?, concelho de Lagos?, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Adelaide da Conceição",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Virgilia de Jesus",
+          "papel": "noiva",
+          "idade": null,
+          "naturalidade": "Lisboa, freguesia de S. Paulo",
+          "residencia": "Travessa de S. Jorge nº 21, 2º, freguesia das Mercês, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, presente)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia de Jesus (solteira, residente com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia Marques Fernandes (casada) e marido Antonio Fernandes (Largo dos F?... nº 31, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Augusto Anelino Ferreira (casado, alfaitate, Travessa de S. José nº 21, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ida Ferreira (solteira, maior, actriz, Travessa de S. José nº 21, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 10 Rodrigues Ferreira (Agustinho?) e de Jesus (Virgilio?)'. 'dia vite e dois de mezembro' (índice: 20 dezembro). Calçada do Combro nº 38-A. Mãe da nubente não sabia escrever — a rogo Alfredo José Martins (casado, costureiro). Emolumentos 1$450. Continua m0021-m0022."
+    },
+    {
+      "registo_id": "002-00003-C-0011",
+      "folio": 23,
+      "data": "1911-12-20",
+      "intervenientes": [
+        {
+          "nome": "Genciano dos Santos",
+          "papel": "noivo",
+          "idade": "vite e tres annos",
+          "naturalidade": "freguesia de Lou?a? [Lourosa?]",
+          "residencia": "rua do Seixal nº 284, loja, d'este bairro",
+          "profissao": "ferreiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "pais incognitos",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "pais incognitos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Delgado",
+          "papel": "noiva",
+          "idade": "vite e seis annos",
+          "naturalidade": "freguesia de Cela, concelho de Seia?",
+          "residencia": "rua do Seixal nº 244, 1º, d'esta cidade",
+          "profissao": "costureira/domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Delgado",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquina? Pureza (naturaes da freguesia de Cela?, ahí residents)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquina Rosa?/Joaquina da Conceicão (casada, domestica, rua General? Crespo? nº 48, cave)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "A?ilio Delgado (solteiro, maior, emprega- do no commercio, residente em Setubal?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Piedade de Lou?a? (casada, domestica, rua do Sol ao Rato nº 73?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José dos Santos Re?... (solteiro, maior, communciante, rua do Seixal nº 286, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 11 M? dos Santos (Genciano) e Delgado? (Anna)' + AVERBAMENTO pálido: dissolvido por obito do conjugue Genciano? dos Santos, falecido em 15 de mez? de 1934?, Boletim nº 283, 3 Jan? 1935. 'dia vite de mezembro de mil novecentos e onze'. Communhão de bens. Emolumentos 1$450; sello 225? + 77. Continua m0024."
+    },
+    {
+      "registo_id": "002-00003-C-0012",
+      "folio": 24,
+      "data": "1911-12-20",
+      "intervenientes": [
+        {
+          "nome": "Adriano Augusto Brandão de Souza Ferreri",
+          "papel": "noivo",
+          "idade": "vite e? annos (25?)",
+          "naturalidade": "freguesia dos Martyres, d'esta cidade",
+          "residencia": "n'esta casa (casa nº 1, lado direito da Avenida Fontes Pereira de Mello, freguesia de S. Sebastião da Pedreira — art. 19º e 43º)",
+          "profissao": "capitalista?",
+          "estado_civil": "divorciado de Beatriz de Pa?ssos Manuel (sentença de 3 de Abril de 1911, juizo da 1ª vara civil d'esta cidade, cartório do 2º ofício)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Adriano Affonso Guilherme Ferreira",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Romana de Louga Falcão, já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria do Carmo Fernandez do Nascimento",
+          "papel": "noiva",
+          "idade": "quarenta e cinco annos",
+          "naturalidade": "Tavira (Algarve)",
+          "residencia": "rua da Palma nº 180, 2º, d'esta cidade",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manuel do Nascimento",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Mariana Rosa da Saúde (aquella já fallecida, esta residente com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joana Francisca da Costa Falcão Freire (casada, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Rosa Candida do Nascimento Mona (casada, domestica, rua São Sebastião da Pedreira nº 31, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Eduardo? (Juiz do Supremo Tribunal?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Alves de Meira (casado, proprietario, rua de São Bras? nº 101, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Maria do Nascimento (solteiro, maior, communciante, rua da Palma nº 181, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio? Dominique? Nunes (casado, conmerciante, Av. da Liberdade nº 174, 4º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José? d'Avelar (solteiro, Av. da Lapa?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 12 Augusto Brandão de Souza Ferreri (Adriano) e do Carmo Fernandez do Nascimento (Maria)' + 'Documentos: Uma escriptura (maço nº 1)' + 'Num atte?to (maço nº 7)'. 'dia vite de mezembro de mil novecentos e onze'. Regimen da separação de bens, escriptura nas notas do notario José Maria de Barcellos Junior, 18.12.1911. Emolumentos 3$350; sello 345 + 85. Continua m0025-m0026."
+    },
+    {
+      "registo_id": "002-00003-C-0013",
+      "folio": 27,
+      "data": "1911-12-26",
+      "intervenientes": [
+        {
+          "nome": "José Ferreira Sampaio",
+          "papel": "noivo",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "freguesia de Fraixiel, concelho de Villa Flor",
+          "residencia": "Travessa da Laranjeira nº 24, 2º, freguesia de Santa Catharina, d'este bairro",
+          "profissao": "emprega- do no commercio",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Borges Sampaio (natural de Fraixiel)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carlota Joaquina Ferreira (natural de Villa Nova de Foz Côa?, já fallecida)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Conceicão Rosa Bello",
+          "papel": "noiva",
+          "idade": "vinte e sete annos",
+          "naturalidade": "Porto (ou Douro)",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Josefina Gutierrez Bello (natural do Porto ou Douro, ahí residente)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Palmyra? Leiroz Fernandes (casada) e marido Florentino Fernandes (communciante, rua d'Assumpção nº 87, 4º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alfredo José Martins (casado, costureiro)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Augusto dos Santos e Silva (casado, emprega- do publico, rua do Kroum? nº 39, terreo)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 13 Ferreira Sampaio (José) e da Conceicão Rosa Bello (Maria)' + AVERBAMENTO pálido: 'É dissolvido por obito da conjuge Maria da Conceicão Rosa Bello, falecida em 8 de mez? de mil novecentos e?enta e oito...' [ilegível]. 'dia vite e seis de mezembro de mil novecentos e onze', 16h30. Communhão de bens. Emolumentos 1$150; sello 245 + 77. Continua m0028."
+    },
+    {
+      "registo_id": "002-00003-C-0014",
+      "folio": 28,
+      "data": "1911-12-21",
+      "intervenientes": [
+        {
+          "nome": "Salustiano Maria Germano d'Almeida Seiva",
+          "papel": "noivo",
+          "idade": "trinta e oito annos",
+          "naturalidade": "freguesia de São Sebastião, concelho de Setubal",
+          "residencia": "casa de sua residencia, rua Particular José Cordin? letra A.S.C., 1º, freguesia de S. Sebastião da Pedreira (art. 19º/43º)",
+          "profissao": "emprega- do no Banco Lisboa & Açores",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Silvestre Augusto Seiva (natural de Elvas, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Mariana do Rozario (natural de Lisboa, presente com o nubente)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Laura O'Neill Seibe d'Azevedo",
+          "papel": "noiva",
+          "idade": "vinte e sete annos",
+          "naturalidade": "freguesia de São Pedro ou C?migado? da cidade do Porto",
+          "residencia": "n'esta casa",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, presente; attestado do medico Doutor A?... Freire Thurnho? maço nº 4)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Emilio d'Azevedo Pereira da Silva (natural do Porto; residente em Lisboa)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Elvira O'Neill Seibe d'Azevedo (natural do Porto, já fallecida)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Euphemia Maria da Conceicão Oliveira (casada, domestica) e marido José Joaquim d'Oliveira (communciante)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Luiza Saraiva Coelho (solteira, maior, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquin José Oliveira (viuvo, proprietario, rua da Paz nº 12, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alfredo? Audis? Vieira (casado, estribeiro?, rua dos Prazeres nº 182, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Paulo Alvares (casado, intupador?, rua do Deque? nº 1, 5º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 14 Han attestado de medico flaco n? 4' + AVERBAMENTO: 'O nubente falleceu em vite e seis de mezembro de mil novecentos e onze, com conta do assento de obito numero noventa e cinco. Lisboa 25 de mezembro de 1911. O ajudante [sig]'. 1 filha: Celestina d'Almeida Seiva, 8 annos, ainda não registada. 21.12.1911, 9h. Emolumentos 2$800; sello 345 + 87. Continua m0029."
+    },
+    {
+      "registo_id": "002-00003-C-0015",
+      "folio": 29,
+      "data": "1911-12-21",
+      "intervenientes": [
+        {
+          "nome": "Geminiano Justino Ferreira",
+          "papel": "noivo",
+          "idade": "quarenta e tres annos",
+          "naturalidade": "freguesia de Louge, concelho de Salvaterra de Magos",
+          "residencia": "rua de São Paulo nº 158, 2º andar, freguesia de São Paulo, d'este bairro",
+          "profissao": "communciante",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Justino José Ferreira",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Helena Perpétua (naturaes da freguesia de Louge, já falecidos)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Domingos",
+          "papel": "noiva",
+          "idade": "trinta e nove annos",
+          "naturalidade": "freguesia da Palamula?/Palmela?, concelho de Setubal",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Domingos",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Rosa (naturaes da dita freguesia)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Benhvinda? dos Vent?s Ferreira (casada, domestica) e marido Vital Justino Ferreira (communciante, residentes em Murge, e de passagem em Lisboa)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Justino Ferreira (solteiro, maior, communciante, Praça de São Paulo nº 17, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquin Domingos Ribeiro (casado, serralheiro)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 15 Justino Ferreira (Geminiano) e Domingos (Anna)'. 21.12.1911, 11h. 5 filhos havidos antes do matrimonio (baptizados na freguesia de São Paulo, já perfilhados/legitimados): Justino José Ferreira (b. 17.12.1903), Geminiano Justino Ferreira Junior (b. 22.03.1908), Helena Maria Ferreira (b. 03.03.1908?), José Domingos Ferreira (b. 15.12.1901), Christina Kaisa? Ferreira (b. 31.03.1905, ainda não registada). Communhão de bens. Emolumentos 1$350; sello 245 + 77. Continua m0030-m0031."
+    },
+    {
+      "registo_id": "002-00003-C-0016",
+      "folio": 32,
+      "data": "1911-12-21",
+      "intervenientes": [
+        {
+          "nome": "João Roman? So?res",
+          "papel": "noivo",
+          "idade": "quarenta e tres annos",
+          "naturalidade": "freguesia do R?batejo?",
+          "residencia": "Travessa da Palha?a?? nº 5, loja, freguesia de Santa Catharina, d'este bairro",
+          "profissao": "communciante",
+          "estado_civil": "viuvo de Joaquina? Leonor (falecida em vite e um de mezembro de mil novecentos e onze, certidão de obito arquivada)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Romão Antonio So?res (já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisca? de Jesus (natural do R?batejo?, residente em Lisboa)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Aurelia dos Santos",
+          "papel": "noiva",
+          "idade": "vinte e outo annos",
+          "naturalidade": "Ribatejo? (tambem)",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José dos Santos (já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernardina? d'Almeida? dos Santos (natural do R?batejo?, residente ahí)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Felisarda? de Jesus Martha? (solteira, maior, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Antonio So?res (casado, communciante, Calçada do... nº 12, terreo)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Emilia de Jesus So?res Martha (casada, domestica)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José dos Santos Callado (solteiro, maior, carpinteiro)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 16 Roman? So?res (João) e dos Santos (Aurelia)' + nota pálida de averbamento posterior: dissolvido por obito da noiva, falecida em 9 de mezembro de 1928, Boletim nº 257, maço nº 3, flaco? 3 de mez? de 1931 [pálido, parcialmente ilegível]. 21.12.1911, 13h. Communhão de bens; 1ª testemunha não sabia escrever — a rogo Pedro José Martins (casado). Emolumentos 1$450; sello 250 + 77. Continua m0033."
+    },
+    {
+      "registo_id": "002-00003-C-0017",
+      "folio": 34,
+      "data": "1911-12-22",
+      "intervenientes": [
+        {
+          "nome": "Joaquim Fonseca Albuquerque",
+          "papel": "noivo",
+          "idade": "vinte e nove annos",
+          "naturalidade": "freguesia de São Julião do Tojal, concelho de Loures",
+          "residencia": "Calçada do Combro nº 38-A, 1º andar, freguesia de S. Sebastião da Pedreira, d'este bairro",
+          "profissao": "escripvão?/empregado?",
+          "estado_civil": "viuvo de Maria Anna da Silva Seiva (falecida em 12 de mezembro de 1911, certidão arquivada)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Antonio Alba? Pe?a (natural do Concelho [Loures?], residente em Se?bra, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "(natural do Concelho, residente em Se?bra, já fallecida)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Judith Augusta Rego",
+          "papel": "noiva",
+          "idade": "vite e? annos",
+          "naturalidade": "freguesia de Sundim?, concelho de Tarouca",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, documento authentico arquivado)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Eduardo dos Santos Rego (natural da freguesia de Sundim?)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Rita de Figueiredo (natural da freguesia de Seitos?), ambas residentes em Santarem",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Leopoldina Trias da Fonseca (casada, domestica) e marido Abel Pereira da Fonseca (communciante, rua das Chagas? nº 5, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Aurelia de Souza? L?niz (casada, domestica) e marido Antonio? L?niz? (communciante, rua Affonso d'Albuquerque nº 5, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 17 Fonseca Albuquerque (Joaquim) e Augusta Rego (Judith)'. 'dia vite e dois de mezembro de mil novecentos e onze', 14h30, Calçada do Combro nº 38-A. Communhão de bens; 3ª testemunha não sabia escrever. Emolumentos 1$450; sello 250 + 87. Continua m0035."
+    },
+    {
+      "registo_id": "002-00003-C-0018",
+      "folio": 35,
+      "data": "1911-12-23",
+      "intervenientes": [
+        {
+          "nome": "José Augusto Leal Pena",
+          "papel": "noivo",
+          "idade": "trinta e um annos",
+          "naturalidade": "freguesia de São Julião do Tojal, concelho de Santarém",
+          "residencia": "Estrada das Laranjeiras nº 61, 1º andar, d'esta cidade",
+          "profissao": "escripvão? de notario?",
+          "estado_civil": "viuvo de Maria Anna da Silva Seiva (falecida em 12 de mezembro do corrente anno, certidão arquivada)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Antonio Alba? Pena (natural do Concelho, residente em Se?bra, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "(natural do Concelho, já fallecida)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Gloria Amaral",
+          "papel": "noiva",
+          "idade": "dezes?eis? annos",
+          "naturalidade": "São Paulo (Brazil)",
+          "residencia": "na certa casa (casa nº 35 da rua Luciano Cordeiro, freguesia do Coração de Jesus, art. 19º e 43º)",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, documento authentico arquivado)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Aquilino do Amaral (natural de Our?a?)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Amelia Caldeira do Amaral (natural da cidade de São Paulo, Brazil)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Af?ca Silva Cabral (casada, domestica) e marido João Cabral (pintor)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Herminia Ale?andre da Silva (casada, domestica, Travessa do Ing?lat?... nº 1, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Gervasio Heliodoro Alves da Silva (casado, escripvão?, Av. da India nº 1, 4º andar)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia? Band?ra? d'Almeida (viuva, domestica, rua do Conde Redondo nº 53, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Couto Lacerda e Lima (casado, proprietario, rua JJ Bonifácio nº 10, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 18 Augusto Leal Pena (José) e da Gloria Amaral (Maria)'. 'dia vite e trez de mezembro de mil novecentos e onze', 10h, na casa nº 35 da rua Luciano Cordeiro (art. 19º e 43º). Communhão de bens. Emolumentos 1$350; sello 250 + 75. Em m0036 nota: 'Em tempo se declara que o nubente reside na Avenida eig? na uma Central do Bairro São Mamede...' Continua m0036."
+    },
+    {
+      "registo_id": "002-00003-C-0019",
+      "folio": 37,
+      "data": "1911-12-23",
+      "intervenientes": [
+        {
+          "nome": "Carlos Dias d'Almeida Rebello",
+          "papel": "noivo",
+          "idade": "vinte e dois annos",
+          "naturalidade": "freguesia de São Sebastião da Pedreira",
+          "residencia": "Estrada das Laranjeiras nº 61, 1º andar, d'esta cidade",
+          "profissao": "emprega- do no commercio",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Dias (natural da freguesia de Santa Iria, concelho de Setubal?, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carlota de Jesus (natural de Se?bra?, residente com o filho)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Albertina d'Oliveira Trindade",
+          "papel": "noiva",
+          "idade": "dezes?eis? annos",
+          "naturalidade": "freguesia das Mercês, d'esta cidade",
+          "residencia": "na certa casa (Estrada das Laranjeiras nº 61, art. 19º e 43º)",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por seus paes, presentes)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ramiro de Seiva Trindade (natural de Se?bra?)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Maria d'Oliveira Trindade (natural de Santarém?, freguesia de Rio de Moinhos?, residente com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Augusto Alves Taraves (casado, tenente reformado de cavalaria) e esposa Gertrudes L?ria d'Oliveira Taraves (domestica, rua Vinte e quatro de Julho nº 184, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Maria da Gloria Trindade (casada — mãe da nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Louis? Joaquina? Brito (casado, morador na Estrada de Benfica nº 127, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Augusto D?nas? (solteiro, emprega- do no commercio, rua do Cardal e São José nº 44, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 19 Dias d'Almeida Rebello (Carlos) e d'Oliveira Trindade (Albertina?)' + AVERBAMENTO pálido: 'É dissolvido por obito da conjuge Albertina Olivia? Rebello? falecida em 21 de mez? de Janeiro de mil novecentos e?enta e?... 6ª Conservatoria do Registo Civil de Lisboa... Boletim nº 26? de ... de 1961' [ilegível]. 23.12.1911, 11h30. Communhão de bens. Emolumentos 3$350; sello 345 + 87. Continua m0038."
+    },
+    {
+      "registo_id": "002-00003-C-0020",
+      "folio": 39,
+      "data": "1911-12-23",
+      "intervenientes": [
+        {
+          "nome": "Carlos Fa?ito Ferreira Torres",
+          "papel": "noivo",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia de São Julião?, da cidade de Setubal",
+          "residencia": "rua Defaz do Guedes? nº 15, em Setubal",
+          "profissao": "engenheiro dos Caminhos de Ferro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Venancio Olimpio Ferreira Torres (natural de Santos-o-Velho?/Santos Thyrso?, residente com o filho)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Palmyra? Augusta? Emilia? Ferreira Torres (natural de Setubal), já falecidos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bertha Dias de Brito Correia",
+          "papel": "noiva",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia de São José, d'esta cidade",
+          "residencia": "rua do Jam?...? nº 28, 1º",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Hilario Dias Correia (natural de Kontre? Mon?...)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Luiza Laura Dias (natural de Lisboa), residentes com a filha",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Luiza Laura Dias (mãe da nubente, na lista de testemunhas)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Antonio Dias Correia (solteiro, maior, caixeiro, residente com a nubente e sua irma)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Venancios Olimpio Ferreira Torres (pae do nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Joaquim da Silva Freitas (solteiro, maior, emprega- do no commercio, rua do Cardal e São José nº 44, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 20 Fa?ito Ferreira Torres (Carlos) e Dias de Brito Correia (Bertha)' + 'Documento: Al?... escriptura (maço nº 1)' + AVERBAMENTO pálido: 'É dissolvido por obito do conjuge Carlos? Ferreira Torres, falecido em 20 de mez? de Janeiro de mil novecentos e?enta e?... Lisboa 14 de mez? de 1919? 6? - Bal 297' [ilegível]. 23.12.1911, 13h. Regimen da separação de bens, escriptura nas notas do notario José Maria de Barcellos Junior, 21.12.1911. Emolumentos 1$150; sello 225 + 77. Continua m0040."
+    },
+    {
+      "registo_id": "002-00003-C-0021",
+      "folio": 41,
+      "data": "1911-12-23",
+      "intervenientes": [
+        {
+          "nome": "José Martins Paiva de Souza",
+          "papel": "noivo",
+          "idade": "quarenta e um annos",
+          "naturalidade": "São Braz d'Alportel, concelho de Faro",
+          "residencia": "rua Rodrigues Sampaio nº 25, freguesia do Coração de Jesus, d'este bairro",
+          "profissao": "escripvão?",
+          "estado_civil": "solteiro (auctorisado pela auctoridade militar, doc. arquivado)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "[José Paiva?] de Louza?",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Barbara (naturaes de São Braz d'Alportel, já falecidos)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Engracia",
+          "papel": "noiva",
+          "idade": "trinta e? annos",
+          "naturalidade": "Fou?i?",
+          "residencia": "residente com o nubente",
+          "profissao": null,
+          "estado_civil": "divorciada de José dos Reis da Silva (sentença de dezes?eis de mez? do corrente anno, juizo da 1ª vara civil d'esta cidade)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco? cir?o Santos (natural de Fa?os?, concelho de Silves, já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Luiza (natural de Loulé, residente em Lisboa)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia G?d?roy Corria (casada, domestica, Calçada das Th?nom?as? nº 32?, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Jeronymo? C?r?... (official do escriptorio reformado)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Eduardo Miguel Corrêa? (porteiro, maior, cap? d'infantaria)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Viegas Louro (solteiro, maior, professor no Lyceum, rua L?a? n?ra do Alem? nº 188?, 4º andar)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 21 Martins Paiva de? Souza (José) e Georgia Maria' + nota pálida (averbamento óbito da conjuge Maria Georgia/Engracia de Souza, falecida em 17.12.1969?, Conservatoria de Porto Salvo?, Boletim 24/61?) [pálido]. 23.12.1911, 15h, Calçada do Combro nº 38-A. 2 filhos antes do matrimonio (baptizados, já perfilhados): José Eduardo do Cairo de Souza (b. 31.?.1903, freguesia das Cruzes), Maria Emilia Caitado? de Souza (b. 17.12.1905, freguesia de Santa I?a?bel). Communhão de bens. Emolumentos 1$850; sello 235 + 87. Continua m0042."
+    },
+    {
+      "registo_id": "002-00003-C-0022",
+      "folio": 42,
+      "data": "1911-12-24",
+      "intervenientes": [
+        {
+          "nome": "Francisco Figueiredo Felgosa",
+          "papel": "noivo",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "V?llas",
+          "residencia": "rua das Amoreiras nº 88, loja, freguesia de S. Mamede, d'este bairro",
+          "profissao": "cot?eir?",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Figueiredo Felgosa",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Filippa da Conceicão (naturaes de V?llas, ahí residentes)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Augusta Regueta?",
+          "papel": "noiva",
+          "idade": "trinta e um annos",
+          "naturalidade": "Lagarinhos?, concelho de Gouveia",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Joaquim da Costa R??. (natural de Lagarinhos, já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "(residente ahí)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "A?ura Dias da Conceicão (solteira, maior, domestica, com o nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquim José? da G?a? (casado, agente da policia, rua de São João da? P?r?... nº 4, 2º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joana de Jesus (solteira, maior, domestica, com o nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alfredo José Martins (casado, costureiro, com a testemunha anterior)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Frederico Joaquim Paes (solteiro, maior, emprega- do no commercio, rua Conde das? F?tas? nº 28, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 22 Figueiredo Felgosa (Francisco) e Regueta? (Ana?)'. 'dia vite e quatro de mezembro de mil novecentos e onze', 15h30, Calçada do Combro nº 38-A. Communhão de bens; ultima testemunha não sabia escrever — a rogo Luciano Frederico da Silva (viuvo, emprega- do p?); 'Resalvo a intrinseca que diz \"poss\"?' Emolumentos 1$450; sello 245 + 86. Continua m0043."
+    },
+    {
+      "registo_id": "002-00003-C-0023",
+      "folio": 44,
+      "data": "1911-12-24",
+      "intervenientes": [
+        {
+          "nome": "Arthur Lopes dos Santos",
+          "papel": "noivo",
+          "idade": "vinte e tres annos",
+          "naturalidade": "São Mamede, d'esta cidade",
+          "residencia": "Patéo do Biaggi nº 88?, loja, freguesia de S. Mamede, d'este bairro",
+          "profissao": "caixeiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Lopes dos Santos (natural de Ourique?)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Barbara Josephina Bessa (natural de Lisboa), residentes na rua do Conde de? Antas?",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Capitolina dos Santos",
+          "papel": "noiva",
+          "idade": "vinte e um annos",
+          "naturalidade": "Lisboa, freguesia de São Mamede",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco? Nunes dos Santos (natural da freguesia de Frades?)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julia Maria Ferreira (natural de Oeiras?), residentes no Patéo do Biaggi",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Beatriz Lopes dos Santos (solteira, maior, domestica, rua do Conde das? F?tas? nº 44, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Lopes dos Santos (solteiro, maior, com a testemunha anterior)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Frederico Joaquim Paes (solteiro, maior, emprega- do no commercio, rua Conde das F?tas? nº 28, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco Nunes dos Santos (casado, trabalhador, residente no Patéo do Biaggi nº 88?, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 23 Lopes dos Santos (Arthur) e dos Santos (Capitolina)' + AVERBAMENTO pálido: 'É dissolvido por obito do conjugue, marido, em 13.? Boletim nº 465, maço nº 2, ano de 1944...' + refs 'Sol. fl? nº 215? ... Vol. nº 315 - 3ª ... anv? de 1919. fl? 67 / Bol. m? 113 ... anv? de 1919. fl? 78 / Bal. m? 1035 - Dir. 4º Conserv. de? em 15/12/48'. 24.12.1911, 12h, Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$450; sello 245 + 85. Continua m0045."
+    },
+    {
+      "registo_id": "002-00003-C-0024",
+      "folio": 45,
+      "data": "1911-12-25",
+      "intervenientes": [
+        {
+          "nome": "Angelo Marques",
+          "papel": "noivo",
+          "idade": "dezes?nove annos (19?)",
+          "naturalidade": "freguesia de Santa Catharina, d'esta cidade",
+          "residencia": "Calçada do Combro nº 141, sobre loja, freguesia de Santa Catharina, d'este bairro",
+          "profissao": "cuteleiro?",
+          "estado_civil": "solteiro (auctorisado por seu pai, doc. arquivado)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "pai incognito",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria d'Assumpção? (natural da freguesia de Ervas?t?o?, concelho de Leiria?, já fallecida)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Judith da Conceicão Garcia",
+          "papel": "noiva",
+          "idade": "dezes?eis annos (17?)",
+          "naturalidade": "freguesia de Santa Catharina",
+          "residencia": "rua da Laranjeira nº 13, loja, d'esta cidade",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por seus paes, presentes)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernardo Victor Garcia",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Balbina d'Al?int?a? (naturaes da freguesia de Santa Catharina, residentes com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Eugenia da Conceicão Garcia Gonsalves (casada, domestica, rua de Santo Antonio? nº 1?, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Vasco Baptista? Nunes da Grotta (solteiro, maior, proprietario, Praça de São Bento nº 28, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio José? de São Marcos (casado, funde?dor?, rua da Olivia? nº 104?, 3º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernardino Victor Garcia (pae da nubente, residente na rua da Laranjeira nº 13, loja)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 24 Marques (Jorge?/Angelo?) e da Conceicão Garcia (Judith)' + AVERBAMENTO-DIVÓRCIO verbatim: 'Por setença de dezes?eis? de mez? de corrente anno, proferida no juizo de Direito da segunda Vara cível d'esta comarca, ... foi auctorisado o divorcio do nubente com o fundamento do artigo quarto numero? quatro do Decreto de tres de mezembro de mil novecentos e dez, tendo a sentence? fazer transito em julgado? em vite e cinco de mez? de mez? corrente anno. Emolumentos por ser de assistencia judiciaria. Documento numero? quinze. Lisboa, ... (cf. fl?aco nº 2)' + 'Averbamento (cf. fl?aco nº 2)'. 25.12.1911, 10h, Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$250; sello 225 + 85. Continua m0046."
+    },
+    {
+      "registo_id": "002-00003-C-0025",
+      "folio": 47,
+      "data": "1911-12-25",
+      "intervenientes": [
+        {
+          "nome": "Antonio N?ra? (índice: 'Antonio Nora')",
+          "papel": "noivo",
+          "idade": "vite e? annos",
+          "naturalidade": "freguesia de S. Pedro, concelho de Peniche?",
+          "residencia": "rua dos Brag?uns? nº 28? letra D. loja, freguesia de S. Sebastião da Pedreira, d'este bairro",
+          "profissao": "trabalhador",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel dos Santos N?ra?",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Felicidade Braz (naturaes da freguesia de S. Pedro, ahí residentes)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria de Jesus",
+          "papel": "noiva",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia de Marcal do Ch?o?, concelho de Celorico da Beira",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria de Jesus (natural da dita freguesia, ahí residente)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Rosa Sim?es da Cunha (solteira, maior, domestica, rua do Monte nº 21?, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Rodrigues da Cunha (casado, emprega- do na Companhia do Gás, residente com a testemunha anterior)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Luciano Frederico da Silva (viuvo)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Martin? (casado, residentes com a 1ª testemunha)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 25 N?ra? (Antonio) e de Jesus (Maria)'. 25.12.1911, 11h30, Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$150; sello 225 + 87. Continua m0048."
+    },
+    {
+      "registo_id": "002-00003-C-0026",
+      "folio": 48,
+      "data": "1911-12-26",
+      "intervenientes": [
+        {
+          "nome": "José de Fou?a Junior",
+          "papel": "noivo",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia de São? Lou?...?, d'esta cidade",
+          "residencia": "Calçada do Combro nº 48? andar, freguesia de S. Paulo, d'este bairro",
+          "profissao": "emprega- do no commercio",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José de Fou?a (natural de Torres Vedras)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carlota? da Piedade (natural de Setubal)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Izaura Virginia Alves de Figueiredo (índice: 'Izaura Virginia Alves de Figueiredo')",
+          "papel": "noiva",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia de Ou?a?, d'esta cidade",
+          "residencia": "rua da Fé nº 23?, 2º, freguesia de S. José, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel? Francisco? de Figueiredo",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Elvira da Conceicão? Marques? Alves",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ant?a Emilia? Fernandes? (casada, domestica, rua da Fé nº 47, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Thomaz Antonio d'Oliveira (casado, governador do tentative? de Cabo Delgado, Av. Duque de Loulé nº 102, 2º/3º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José de Fou?a (casado, communciante, rua do Conde Redondo nº 55, 1º — pae do nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco Nunes (casado, communciante)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 26 de Fou?a Junior (José) e Virginia Alves de Figueiredo (Iz?aura?)' + nota pálida: 'A noiva faleceu em mezembro? de corrente anno?... da Conservatoria de Pa?ca?... Maço nº 1...' [pálido, ilegível]. 26.12.1911, 12h, Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$350; sello 245 + 85. Continua m0049."
+    },
+    {
+      "registo_id": "002-00003-C-0027",
+      "folio": 50,
+      "data": "1911-12-26",
+      "intervenientes": [
+        {
+          "nome": "Jayme? Bernardino de? ... (índice: 'Jaym? Bernardino')",
+          "papel": "noivo",
+          "idade": "vinte e dois annos",
+          "naturalidade": "freguesia da Junqueira? em Santarém",
+          "residencia": null,
+          "profissao": "pintor",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "João Bernardino Junior",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Rosa (naturaes tambem da Junqueira em Santarém, ahí residentes)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Luz",
+          "papel": "noiva",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "freguesia de Marinha Grande, concelho de Leiria",
+          "residencia": "rua das F?rias? letra B.D., 1º, freguesia de S. Sebastião da Pedreira, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por seus paes)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco? Duarte? de Oliveira (já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Joaquina (natural da freguesia de Marinha Grande)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Amelia do Carmo Lourenço (casada, domestica) e marido Alfredo Duarte? Lourenço (compositor, rua da Cruz de Santa Apolonia nº 21, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Narciso Rodrigues (casado, pharmaceutico, Praça da Lavra? nº 16, 4º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alfredo Ferreira da Cunha (casado, serralheiro, Travessa da Bica Grande? nº 22, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Gregório Ribeiro (solteiro, residente na Travessa da Bica Grande? nº ?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 27 Bernardino? [Jayme?] e da Luz (Maria)'. 'dia vite e ois de mezembro' (índice: 26 dezembro), 13h, Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$450; sello 255 + 85. Continua m0051."
+    },
+    {
+      "registo_id": "002-00003-C-0028",
+      "folio": 51,
+      "data": "1911-12-27",
+      "intervenientes": [
+        {
+          "nome": "Agostinho Pagini? (índice: 'Joaquim Agostinho')",
+          "papel": "noivo",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "freguesia do Carvalhal?, concelho de S?o Martinho? [São Martinho do Bispo, Coimbra?]",
+          "residencia": "Travessa da Bica Grande nº 6?, 1º, freguesia de S. Paulo, d'este bairro",
+          "profissao": "maritime?",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Pagini (já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Cecilia da Silva (natural da freguesia do Carvalhal?, residente ahí)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria de Jesus",
+          "papel": "noiva",
+          "idade": "vinte e outo annos",
+          "naturalidade": "freguesia da Madalena, concelho de Torres Vedras",
+          "residencia": "Largo de S. Paulo nº 7, 2º, d'esta cidade",
+          "profissao": "costureira",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José? Avelino? Callado (natural da freguesia da Madalena, concelho de Setubal?, já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Delfina Henriques dos Santos Cardoso (natural da freguesia de S. B?a?, residentes com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carolina de Jesus? (solteira, maior, domestica, Travessa do Funil nº 18?, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Francisco dos Santos (casado, padeiro, rua dos Legos? nº 42, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Ferreira Souto? (polleiro?, maior, emprega- do communciante?, rua da Cruz da Carreira nº 22, rez do chão)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Gregório Ribeiro (solteiro, residente na Travessa da Bica Grande? nº ?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cfº 28 Agostinho [P]agini? e de Jesus (Maria)' + AVERBAMENTO pálido: 'É dissolvido por obito do conjuge? mulher ... Boletim 887. maço nº 1?... 1968?... Tele 77-1886' [ilegível]. 27.12.1911, 11h, Calçada do Combro nº 38-A. Communhão de bens; nubentes e 1ª e 5ª testemunha não sabiam escrever — a rogo Pedro José Martins (casado, costureiro). Emolumentos 1$150; sello 225 + 87. Continua m0052."
+    },
+    {
+      "registo_id": "002-00003-C-0029",
+      "folio": 52,
+      "data": "1911-12-27",
+      "intervenientes": [
+        {
+          "nome": "José d'Andrade e Neves (índice: 'José d'Andrade Neves')",
+          "papel": "noivo",
+          "idade": "vinte e sete annos",
+          "naturalidade": "freguesia de São Martinho do Bispo, concelho de Coimbra",
+          "residencia": "Rua da Quitinha? nº sessenta e seis, freguesia das Cruzes, d'este bairro",
+          "profissao": "serralheiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Camillo d'Andrade?",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Anna Engracia Pedrosa (naturaes da Freguesia da Fig?... Foz?, já fallecidos)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Adelaide da Conceicão Duarte",
+          "papel": "noiva",
+          "idade": "vinte e um annos",
+          "naturalidade": "freguesia das Mercês, d'este bairro",
+          "residencia": "Travessa de Broschela? nº vinte e seis, d'esta cidade",
+          "profissao": "costureira/domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernarda da Conceicão (natural da freguesia de Sarzedas, concelho de Castelo Branco, residente com sua filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Conceicão (casada, domestica) e marido Francisco Rocha Junior (caixeiro? de fora de Lisboa, residentes na rua de São Bento nº 402?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Daniel dos Santos (solteiro, maior, serralheiro, rua de São Bento nº 229?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Duarte Junior (solteiro, maior, carpinteiro, residente com a testemunha)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'cf 29 / d'Andrade e Neves (Jod?)'. 'Às onze hora da tarde do dia vite e sete de mezembro de mil novecentos e onze', Calçada do Combro nº 38-A. Communidade de bens. Corpo do assento em m0053; margem direita de m0053 tem averbamento pálido: 're?... dissolvido por obito do conjugue, falecido em mezembro de mil novecentos e?... Boletim nº 682? maço nº ... 2ª Conservatoria... fl? 164-0) à fl? Lisboa' [ilegível]; notas a lápis 'flc 7-1880' / 'flc 30-1880'. Assinaturas (m0054 topo): Adelaide da Conceicão Duarte, José de Andrade e Neves, Maria da Conceicão, Francisco? da Costa? Prim?..., Daniel dos Santos, José Duarte Junior, José Amancio da Silva."
+    },
+    {
+      "registo_id": "002-00003-C-0030",
+      "folio": 54,
+      "data": "1911-12-30",
+      "intervenientes": [
+        {
+          "nome": "Thomaz Fernandes",
+          "papel": "noivo",
+          "idade": "vinte e um annos",
+          "naturalidade": "freguesia de São Mamede, d'este bairro",
+          "residencia": "rua das Amoreiras nº 72, 1º andar, freguesia de S. Mamede, d'este bairro",
+          "profissao": "typographo",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Mathias Fernandes (natural da freguesia de Fachufe?..., concelho de Valhelhas?)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Antonia (natural da freguesia de Alfragide?), residentes com o filho",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alice Justina Cardoso",
+          "papel": "noiva",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "freguesia da Madalena, d'esta cidade",
+          "residencia": "rua do Vic?r d? Val?r? letra J.B., 5º andar, d'esta cidade",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio Justino Cardoso (natural da freguesia de Az?eita?o?, concelho de Setubal, já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Delfina Henriques dos Santos Cardoso (natural da freguesia de S. B?a?, residentes com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Miguel David Gonsalves (casado, emprega- do na Imprensa Nacional) e esposa Maria Emilia Gonsalves Gonsalves (domestica, residentes na rua de S. Bento? das Pedreiras? nº 21?, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Victor Gue?eveira (casado, photographo, residente com a testemunha)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ilda Gue?eveira (casada, domestica, residente com a anterior)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 30 / Fernandes (Thomaz) e / Justina Cardoso (Alice)'. 'Às dez horas da manhã do dia tinta e ouze de mezembro de mil novecentos e onze', Calçada do Combro nº 38-A. Communhão de bens. Emolumentos 1$150; sello 225 + 87. Continua m0055."
+    },
+    {
+      "registo_id": "002-00003-C-0031",
+      "folio": 55,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "Antonio Pereira d'Oliveira",
+          "papel": "noivo",
+          "idade": "vinte e dous annos",
+          "naturalidade": "freguesia do Sacramento, d'esta cidade",
+          "residencia": "rua Ferrageal? do Bairro? nº 31, 3º, d'esta cidade",
+          "profissao": "carpinteiro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manoel Pereira d'Oliveira (natural da freguesia da Lapa, concelho de Soure?, já fallecido)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Carolina Augusta da Lapa (natural da freguesia da Lapa, concelho de Soure?, residente em Lisboa)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Amelia Marques Linde?/Sim?es? (índice: 'Amelia Marques Simões')",
+          "papel": "noiva",
+          "idade": "vite e dous annos",
+          "naturalidade": "freguesia de Villa Cova da? Rainha?, concelho de Santa Comba D?o?",
+          "residencia": "rua de Santa Martha nº 163?, 3º, freguesia do Coracão de Jesus, d'este bairro",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernardo? Gonsalves Sim?es (natural da freguesia de Villa Cova da Rainha)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Amelia Marques d'Almeida? e Bastos? (natural da freguesia de Treixedo?, residentes com a filha)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Paula? da Silva Sim?es (casada, domestica, rua do E?... nº 31, 1º?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Lopes Gomes (casado, trabalha- dor, rua da Graça nº 26, 1º)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "A?...? Gomes da Costa (casada, domestica, rua Alexandre Herculano nº 5)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alexandre Herculano? Gonsalves Sim?es (solteiro, residente com o nubente)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 31 Pereira d'Oliveira (Antonio) e Marques Linde? (Amelia)'. 'dia tinta e um de mezembro de mil novecentos e onze', 14h, Calçada do Combro nº 38-A. Communhão de bens. Continua m0056-m0057."
+    },
+    {
+      "registo_id": "002-00003-C-0032",
+      "folio": 57,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "Eduardo de Franco",
+          "papel": "noivo",
+          "idade": "vinte annos",
+          "naturalidade": "freguesia do Socorro, d'esta cidade (Lisboa)",
+          "residencia": "Estrada da Beneficencia, freguesia da Beneficencia (com os pais)",
+          "profissao": "pharmaceutico",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "[nome do pai?]",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Estephania Joana Calhaes?",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Gertrudes Ferreira",
+          "papel": "noiva",
+          "idade": "trinta annos",
+          "naturalidade": "freguesia de Dois Portos, concelho de Torres Vedras",
+          "residencia": "Estrada de Monsanto, freguesia da Ajuda",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Ferreira (natural de Dois Portos)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Purificação Franco (natural de Dois Portos, já fallecida; elle residente na freguesia da Ajuda)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joseph Bellard da Fonseca (casado, [proprietario], residente na Quinta dos Machados em Beneficencia)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Domingos [José?] Gomes das Neves (casado, [proprietario], residente em Calhariz de Beneficencia)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 32 / Franco (Eduardo) e / Ferreira (Gertrudes)'. 'às duas horas da tarde do dia tinta e hum de dezembro de mil novecentos e onze', Calçada do Combro nº 38-A. Leitura arts 1º, 3º, 38º e 39º decreto nº 1 de 25.12.1910. Continua m0058."
+    },
+    {
+      "registo_id": "002-00003-C-0033",
+      "folio": 59,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "Antonio Lourenço",
+          "papel": "noivo",
+          "idade": "vinte e cinco annos",
+          "naturalidade": "freguesia de Povos de Cima?, concelho de Azambuja",
+          "residencia": "Travessa de São José nº 27?, freguesia de [Ajuda?]",
+          "profissao": "empregado nos Caminhos de Ferro",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manuel Gaspar?",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Rita Maria (natural de Povos, já fallecida)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria José Pilar",
+          "papel": "noiva",
+          "idade": "trinta e seis annos",
+          "naturalidade": "Campos Maior",
+          "residencia": "residente com o nubente",
+          "profissao": "domestica",
+          "estado_civil": "solteira",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Francisco Pilar (tambem natural de Campos Maior)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Florinda Rosa (natural da freguesia de São Vicente da cidade de Évora), já fallecidos",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "[Herminia?] Rosa (solteira, domestica, residente na rua Maria Pia, letra R)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Ramos (solteiro, caixeiro, residente com a [criada?] na rua Braz? nº 9)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Luciano Frederico da Silva (viuvo, sysempregado na [Refinação?], communidade de bens)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 33 / Lourenço (Antonio) e / José Pilar (Maria)'. 'às tres? horas da tarde do dia tinta e hum de dezembro de mil novecentos e onze', Calçada do Combro nº 38-A. Leitura arts 1º, 2º, 38º, 39º. Emolumentos 1405 reis; sello 1405 + 77. Continua m0060."
+    },
+    {
+      "registo_id": "002-00003-C-0034",
+      "folio": 60,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "Antonio José Dinis",
+          "papel": "noivo",
+          "idade": "vinte e seis annos",
+          "naturalidade": null,
+          "residencia": "Avenida da Liberdade nº 64, freguesia do Sacramento",
+          "profissao": "sysempregado na Refrigeração Grande",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Antonio José Dinis",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Rosa (natural da freguesia da Preguntella?, concelho de ?, já fallecida; ella ahí residente)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria das Prazeres [dos Prazeres]",
+          "papel": "noiva",
+          "idade": "trinta e outo annos",
+          "naturalidade": "freguesia da Preguntella?, concelho de [Arranguez?/Alenquer?]",
+          "residencia": "residente com o nubente",
+          "profissao": null,
+          "estado_civil": "viúva de José Carlos Ferreira (falecido; certidão de obito junta ao processo)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Florinda Regueta? Crespim? (natural da freguesia de Arroguim?)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Leonor Regueta Gonsalves Louza? (divorciada?, residente na Avenida da Liberdade nº 17)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Bernardino Thomaz? Rosa (solteiro, residente na Travessa do Forno? nº 18)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Olimpio Dinis Smart? (20? annos, solteiro, sysempregado na Avenida Fontes Pereira de Mello nº 18)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 34 / José Dinis (Antonio) e / Engracia (Orania?)' — noiva no corpo: Maria das Prazeres. 'As [seis?] horas da manhã do dia tinta e hum de dezembro de mil novecentos e onze'. Communidade de bens. Leitura arts 1º, 2º, 38º, 39º; arts 18º e 20º Código do Registo Civil. Emolumentos 1405 reis. AVERBAMENTO pálido na margem direita de m0061 (menção a certidão/transcrição, '16 de Abril de 1962'?, ilegível). Continua m0061-m0062."
+    },
+    {
+      "registo_id": "002-00003-C-0035",
+      "folio": 62,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "Francisco Cord?iro? / Gracindo? (margem: 'Gracindo? (Francisco)'; índice: 'Francisco Cord?iro')",
+          "papel": "noivo",
+          "idade": "vinte e dois annos",
+          "naturalidade": null,
+          "residencia": "Calçada do Marquez de Abrantes nº 99?/49?",
+          "profissao": "sysempregado na Calçada do Marquez de Abrantes nº 99?/49?",
+          "estado_civil": "solteiro",
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Cordin? (natural da villa e concelho de Alcoentre?)",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Brigida dos Santos",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Alice d'Oliveira Rodrigues",
+          "papel": "noiva",
+          "idade": "dezoito annos",
+          "naturalidade": "freguesia de Santa Catharina de [?]",
+          "residencia": "rua [dos Prazeres?] nº ?, d'esta cidade",
+          "profissao": "domestica",
+          "estado_civil": "solteira (auctorisada por sua mãe, presente)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Manuel? Rodrigues (natural de Santa Catharina, já fallecido)",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Rosa d'Oliveira (natural da freguesia de Proen?la?, concelho de Torres Vedras?)",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Filippe dos Santos Vianna (casado, sysempregado na Calçada da [Fabrica?] nº 46)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Julio Cesar Gonsalves Ferreira (casado, sysempregado, rua Pedro Dias nº 10?)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Thomaz? [caixeiro?]",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Marcelino? Cord?... (casado, sysempregado, nº 18)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquim Cord?... (solteiro, funccionario publico, residente nesta casa)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 35 / Gracindo? (Francisco) e / d'Oliveira Rodrigues (Alice)'. 'Pelas doze horas da manhã do dia tinta e hum de mez?embro de mil novecentos e onze', Calçada do Combro nº 38-A. Communidade de bens. Leitura arts 1º, 2º, 38º, 39º. Emolumentos 1405 reis. Continua m0063-m0064."
+    },
+    {
+      "registo_id": "002-00003-C-0036",
+      "folio": 64,
+      "data": "1911-12-31",
+      "intervenientes": [
+        {
+          "nome": "José? dos Reis da Silva (índice: 'José dos Reis da Silva')",
+          "papel": "noivo",
+          "idade": "dezoito annos (no original)",
+          "naturalidade": "freguesia de Nossa Senhora da Luz de Lagoa (Algarve) — baptisado",
+          "residencia": "morador na dita freguesia (no original)",
+          "profissao": "calleiro? (no original)",
+          "estado_civil": "solteiro (no original); divorciado posteriormente (averbamento)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Joaquim José da Silva",
+          "papel": "pai do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria da Luz (naturaes da dita freguesia)",
+          "papel": "mae do noivo",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Maria Engracia dos Prazeres (índice: 'Maria Engracia')",
+          "papel": "noiva",
+          "idade": "dezoito annos (no original)",
+          "naturalidade": "freguesia de Nossa Senhora da Luz de Lagoa (Algarve)",
+          "residencia": "moradora na dita freguesia (no original)",
+          "profissao": "domestica (no original)",
+          "estado_civil": "solteira (no original); divorciada posteriormente (averbamento)",
+          "pessoa_id": null
+        },
+        {
+          "nome": "Ignacio dos Santos",
+          "papel": "pai do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "Emilia Luiza da Luz? de Lagoa?",
+          "papel": "mae do noiva",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "José Cabrita Nunes (proprietario)",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        },
+        {
+          "nome": "João Garcia Bilieiro (proprietario) — testemunhas do assento paroquial original",
+          "papel": "padrinho/madrinha",
+          "idade": null,
+          "naturalidade": null,
+          "residencia": null,
+          "profissao": null,
+          "estado_civil": null,
+          "pessoa_id": null
+        }
+      ],
+      "observacoes": "Margem: 'Nº 36 / dos Reis da Silva (José?) e / Engracia (Orania?/dos Prazeres) / Documento: Uma certidão'. Transcrito em Lisboa aos 31 de mezembro de 1911 ('Lisboa ... de mezembro de 1911 / O ajudante José Amancio da Silva'). Original: casamento catholico na egreja parochial de Nª Srª da Luz da Villa de Lagoa (Algarve), livro de casamentos do anno de 1897?, 'folhey 39?', 'Aos [?] dias do mes de Jane?iro do anno mil oitocentos e noventa e oito' (01.1898?). Parocho: José Gregorio d'Assumpção Cabrita; na conference: Ignácio dos Santos da Negra?. Margem direita (m0065): 'Uma certidão (Maço nº 2) ... (Maço nº 5) ...' + averbamento pálido mencionando divórcio (cf. maço nº 5). Emolumentos da transcrição 182 reis; sello 180 + 50. Continua m0065."
+    }
+  ],
+  "divorcios": [
+    {
+      "assento_num": 2,
+      "data_sentenca": null,
+      "juizo": null,
+      "transito": null,
+      "flaco": null,
+      "ex_conjuge_1": "Augusto Brandão de Louga Ferreira",
+      "ex_conjuge_2": "Dona Beatriz de Pa?ssos Manuel",
+      "folio": 9,
+      "digitarq": "https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false&selectedFile=30751361&fileType=IMAGE",
+      "texto": "Margem: 'Documento: Uma certidão de divórcio (maço nº 2)'. Transcrito em Lisboa aos 12 de mezembro de 1911. Original: casamento catholico aos 09 dias do mez de mez? de mil oitocentos e noventa e seis (09.?.1896), egreja parochial da Sé de Leiria, bairro do Rocio; celebrante prior parochial da Sé de Leiria. AVERBAMENTO na margem: 'Por setença de tres de Abril de mil novecentos e ouze [oito], profer"
+    },
+    {
+      "assento_num": 3,
+      "data_sentenca": null,
+      "juizo": "1ª vara cível de Lisboa",
+      "transito": null,
+      "flaco": null,
+      "ex_conjuge_1": "Ricardo Augusto Brandão de Louga Ferreira",
+      "ex_conjuge_2": "Dona Beatriz de Pa?ssos Manuel",
+      "folio": 11,
+      "digitarq": "https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false&selectedFile=30751359&fileType=IMAGE",
+      "texto": "Margem: 'Documento: Uma setença de divórcio (maço nº 5)'. Transcrição da sentence de divórcio legitimo: author Ricardo Augusto Brandão de Louga Ferreira, ré Dona Beatriz de Pa?ssos Manuel; escrivão Francisco Ignacio d'Abreu Moniz Henriques, 2º ofício do Juizo de direito da 1ª vara cível de Lisboa. Sentença: 'Julgo procedente e provada a presente acção... divorcio entre os ditos conjuges para todos"
+    },
+    {
+      "assento_num": 24,
+      "data_sentenca": null,
+      "juizo": "segunda Vara cível d'esta comarca",
+      "transito": null,
+      "flaco": null,
+      "ex_conjuge_1": "Angelo Marques",
+      "ex_conjuge_2": "Judith da Conceicão Garcia",
+      "folio": 45,
+      "digitarq": "https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false&selectedFile=30751402&fileType=IMAGE",
+      "texto": "Margem: 'cfº 24 Marques (Jorge?/Angelo?) e da Conceicão Garcia (Judith)' + AVERBAMENTO-DIVÓRCIO verbatim: 'Por setença de dezes?eis? de mez? de corrente anno, proferida no juizo de Direito da segunda Vara cível d'esta comarca, ... foi auctorisado o divorcio do nubente com o fundamento do artigo quarto numero? quatro do Decreto de tres de mezembro de mil novecentos e dez, tendo a sentence? fazer tr"
+    },
+    {
+      "assento_num": 36,
+      "data_sentenca": null,
+      "juizo": null,
+      "transito": null,
+      "flaco": null,
+      "ex_conjuge_1": "José? dos Reis da Silva (índice: 'José dos Reis da Silva')",
+      "ex_conjuge_2": "Maria Engracia dos Prazeres (índice: 'Maria Engracia')",
+      "folio": 64,
+      "digitarq": "https://digitarq.arquivos.pt/fileViewer/08130e9f049b4bf6bb037ce3bef71016?isRepresentation=false&selectedFile=30751421&fileType=IMAGE",
+      "texto": "Margem: 'Nº 36 / dos Reis da Silva (José?) e / Engracia (Orania?/dos Prazeres) / Documento: Uma certidão'. Transcrito em Lisboa aos 31 de mezembro de 1911 ('Lisboa ... de mezembro de 1911 / O ajudante José Amancio da Silva'). Original: casamento catholico na egreja parochial de Nª Srª da Luz da Villa de Lagoa (Algarve), livro de casamentos do anno de 1897?, 'folhey 39?', 'Aos [?] dias do mes de Ja"
+    }
+  ],
+  "transcrito_por": "Mistral Vibe (OCR + vision two-pass)",
+  "atualizado_em": "2026-11-30"
+}
